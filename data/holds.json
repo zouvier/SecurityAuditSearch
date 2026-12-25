@@ -1,0 +1,65 @@
+[
+  {
+    "source": "aave",
+    "path": "audits/2025-11-29_Pashov_Aave-v3.6.pdf",
+    "blob": "972d6e5c81e52f754573f78465018607e9389e61",
+    "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+    "verified": "2026-12-25",
+    "reason": "conflict",
+    "note": "The filename identifies v3.6 in 2025. The cover identifies v3.7 in March 2026. The registry already contains a separate v3.7 report."
+  },
+  {
+    "source": "aave",
+    "path": "audits/2026-03-30_Savant_Aave-v3.7.pdf",
+    "blob": "6129d6a7b58ed9d87bc30ac432de57a4f6ad8b20",
+    "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+    "verified": "2026-12-25",
+    "reason": "automated",
+    "note": "The title page describes an AI-generated assessment. A separate human engagement has not been confirmed for this file."
+  },
+  {
+    "source": "lido",
+    "path": "Certora Lido V3 Audit Report - 12-2025.pdf",
+    "blob": "4a66176dc5867d94669ad238a9d13559ff820130",
+    "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+    "verified": "2026-12-25",
+    "reason": "draft",
+    "note": "The cover identifies the report as a draft."
+  },
+  {
+    "source": "lido",
+    "path": "Certora Staking Router v3 Audit Report 07-2026.pdf",
+    "blob": "f128d6830dfd156d80bb53fa716b3484837e52d9",
+    "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+    "verified": "2026-12-25",
+    "reason": "draft",
+    "note": "The extracted cover contains conflicting draft and final markings. Confirm the released edition before use."
+  },
+  {
+    "source": "morpho",
+    "path": "audits/2023-11-14-morpho-blue-irm-cantina-managed-review.pdf",
+    "blob": "52ab0ca1035154ef7a089d4c89e3c80d3b362b80",
+    "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+    "verified": "2026-12-25",
+    "reason": "draft",
+    "note": "The cover has a draft marking."
+  },
+  {
+    "source": "v3",
+    "path": "audits/abdk/audit.pdf",
+    "blob": "d851413d0d76e3dee9559ebad2837f438bbd9858",
+    "revision": "5ea68a77cb541c6b3812df783be71ba8c081e25f",
+    "verified": "2026-12-25",
+    "reason": "date",
+    "note": "A defensible report date has not been established for this copy."
+  },
+  {
+    "source": "vaults",
+    "path": "audits/2025-08-11-spearbit.pdf",
+    "blob": "d7f27e87edcc2b81d2ed1b0a5f7ea9e90eb41943",
+    "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+    "verified": "2026-12-25",
+    "reason": "edition",
+    "note": "Verify how this fix review relates to the other Vaults v2 editions before counting another engagement."
+  }
+]

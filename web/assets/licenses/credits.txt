@@ -1,0 +1,30 @@
+Audit Atlas asset credits
+
+Geist and Geist Mono
+Variable Latin webfonts from @fontsource-variable/geist and @fontsource-variable/geist-mono.
+https://github.com/vercel/geist-font
+SIL Open Font License 1.1. See geist.txt and geist-mono.txt.
+
+Interface symbols
+Selected icons from lucide-static, assembled into an SVG sprite.
+https://lucide.dev/
+See lucide.txt for ISC and Feather license notices.
+
+Protocol and ecosystem identifiers
+Most identifiers are the background token and network SVGs distributed with @web3icons/core.
+https://github.com/0xa3k5/web3icons
+See web3icons.txt for its MIT notice. The exceptions are these project marks.
+
+Gearbox
+https://www.gearbox.finance/assets/brand/gearbox-icon.svg
+
+MEV-X
+https://mev-x.com/assets/img/favicon_new.svg?v=2
+
+Resolv
+https://resolv.xyz/
+https://framerusercontent.com/images/byazBRh38f5ATxPhXNbRKqTrws.svg
+
+Third-party marks identify the corresponding project or ecosystem. They belong to their respective owners. No affiliation or endorsement is implied. See web/marks.js for the mapping. A token symbol can stand for its protocol here. It does not identify a specific audited token deployment.
+
+The stacked document illustration, Audit Atlas symbol, generic EVM indicator and dropdown chevron are project artwork.

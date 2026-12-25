@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="232" viewBox="0 0 760 232" fill="none">
+<defs>
+ <pattern id="grid" patternUnits="userSpaceOnUse" width="84" height="44">
+  <path d="M0 0L84 44M0 44L84 0" stroke="#8e75eb" stroke-opacity=".16" stroke-width=".8"/>
+  <path d="M0 0L84 44M0 44L84 0" stroke="#8e75eb" stroke-dasharray=".4 9.08" stroke-opacity=".3" stroke-linecap="round" stroke-width="1.1"/>
+  <circle cx="42" cy="22" r="1.25" fill="#9681e8" opacity=".4"/>
+ </pattern>
+ <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".38" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <mask id="f"><path fill="url(#fade)" d="M0 0h760v232H0z"/></mask>
+ <linearGradient id="path"><stop stop-color="#a493ff" stop-opacity="0"/><stop offset=".6" stop-color="#9a81ff"/><stop offset="1" stop-color="#8463fd" stop-opacity=".16"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2=".12">
+  <stop stop-color="#b6a8ff"/><stop offset=".26" stop-color="#846af3"/><stop offset=".48" stop-color="#7351ed"/><stop offset=".54" stop-color="#ac94ff"/><stop offset="1" stop-color="#8065f5"/>
+ </linearGradient>
+ <linearGradient id="face" x1=".1" y1=".1" x2=".85" y2="1"><stop stop-color="#fdfcff"/><stop offset=".45" stop-color="#f4f1ff"/><stop offset="1" stop-color="#c5bbff"/></linearGradient>
+ <linearGradient id="ink" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#6345e8"/><stop offset="1" stop-color="#ac9aff"/></linearGradient>
+ <linearGradient id="middle"><stop stop-color="#dcd2ff"/><stop offset=".6" stop-color="#ab97fc"/><stop offset="1" stop-color="#daccff"/></linearGradient>
+ <radialGradient id="shadow"><stop stop-color="#7458e8" stop-opacity=".6"/><stop offset="1" stop-color="#7961ed" stop-opacity="0"/></radialGradient>
+ <g id="chip">
+  <path d="M-99 -1v8q0 4 6 7l81 43q12 6 24 0l81-43q6-3 6-7v-8" fill="url(#edge)" stroke="#9274ee" stroke-width=".7"/>
+  <path id="plate" d="M-93 -7l81-43q12-6 24 0l81 43q12 6.5 0 13l-81 43q-12 6-24 0l-81-43q-12-6.5 0-13Z" fill="url(#middle)" stroke="#fff" stroke-width="1.3"/>
+ </g>
+ <g id="node">
+   <path d="m0 0 13 7v14l-13 7-13-7V7z" fill="url(#edge)" stroke="#a595fb"/>
+   <path d="M0 0l13 7-13 7-13-7z" fill="url(#face)" stroke="#fff"/>
+   <path d="m0 14 13-7v14l-13 7z" fill="#8870ee" opacity=".75"/>
+ </g>
+ <g id="pin"><ellipse rx="5" ry="3" fill="#9073f6"/><ellipse rx="2.6" ry="1.45" fill="#fff"/></g>
+</defs>
+<g mask="url(#f)">
+ <path fill="url(#grid)" d="M0 0h760v232H0z"/>
+ <path d="M55 157l155-81 63 33 127-66M630 22l-84 44-42-22-84 44M758 44 588 132l-53-28-130 68M292 198l44-22-84-44-105 55M546 110l-84 44M294 10l63 33 84-44M275 111l-42 22-110-58" stroke="url(#path)" stroke-width="1.3"/>
+ <path d="M19 5l181 93 85-44 84 44m137-30 124 65 123-65M118 26l126 66" stroke="#a695f4" stroke-dasharray="3 5" opacity=".65"/>
+ <path d="M607 17 478 83M245 49l85 45m240 14-86 45M138 17l77 40" stroke="#fff" stroke-width="2"/>
+ <use xlink:href="#pin" x="210" y="76"/><use xlink:href="#pin" x="588" y="132"/><use xlink:href="#pin" x="546" y="66"/><use xlink:href="#pin" x="336" y="176"/><use xlink:href="#pin" x="628" y="22"/>
+ <ellipse cx="413" cy="135" rx="164" ry="67" fill="url(#shadow)"/>
+ <g transform="translate(410 68) scale(.95 .91)">
+   <use xlink:href="#chip" y="48" opacity=".52"/>
+   <use xlink:href="#chip" y="32" opacity=".75"/>
+   <use xlink:href="#chip" y="16"/>
+   <use xlink:href="#chip"/>
+   <use xlink:href="#plate" style="fill:url(#face)"/>
+   <path d="M-93 -7l81-43q12-6 24 0l81 43q12 6.5 0 13l-81 43q-12 6-24 0l-81-43q-12-6.5 0-13Z" fill="url(#face)" stroke="#fff" stroke-width="1.6"/>
+   <g transform="matrix(.87 .46 -.87 .46 0 -41)">
+     <rect x="5" y="6" width="80" height="78" rx="8" fill="none" stroke="#bcaefb" stroke-width="1.25"/>
+     <rect x="15" y="17" width="21" height="21" rx="4" fill="url(#ink)"/>
+     <path d="M21 33v-5m5 5V22m5 11v-8" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+     <path d="M44 22h26m-26 9h19M17 48h54M17 59h54M17 70h32" stroke="url(#ink)" stroke-width="4.3" stroke-linecap="round"/>
+   </g>
+ </g>
+ <use xlink:href="#node" transform="translate(274 88) scale(.88)"/><use xlink:href="#node" transform="translate(566 81) scale(1.12)"/>
+ <use xlink:href="#node" transform="translate(325 18) scale(.64)" opacity=".72"/><use xlink:href="#node" transform="translate(652 43) scale(.66)" opacity=".58"/>
+ <use xlink:href="#node" transform="translate(194 123) scale(.59)" opacity=".54"/>
+</g>
+</svg>

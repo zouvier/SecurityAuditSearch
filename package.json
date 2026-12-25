@@ -1,0 +1,21 @@
+{
+  "name": "security-audit-search",
+  "version": "2.0.0",
+  "description": "Audit Atlas — a source-backed crypto audit explorer and tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 -m registry build",
+    "start": "npm run build && python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "refresh": "python3 -m registry refresh",
+    "test": "python3 -m unittest discover -s tests -v && node --test tests/*.test.mjs",
+    "test:browser": "npm run build && node tests/browser.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}

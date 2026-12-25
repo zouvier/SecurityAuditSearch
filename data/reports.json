@@ -1,0 +1,6866 @@
+[
+  {
+    "id": "1inch-aggregation-router-v4-mixbytes-2021-10-01",
+    "protocol": "1inch",
+    "title": "Aggregation Router v4",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Aggregation router",
+      "AggregationRouterV4.sol",
+      "ClipperRouter.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2021-10-01",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "1inch/Aggregation Router V4/1Inch Aggregation Router V4 Security Audit Report.pdf",
+        "blob": "53ca25d19236026f05427b8c86074af3078c5b24",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "version": "v4",
+    "start": "2021-09-15",
+    "end": "2021-10-01",
+    "refs": [
+      {
+        "sha": "93868c483180cf74fc2551568f0396938b3eeaa8",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "0c89b19e78af194c3a85f74de5954cfc72fbe7b1",
+        "label": "Final",
+        "page": 7
+      }
+    ],
+    "indexLine": 202
+  },
+  {
+    "id": "1inch-aggregation-router-v5-mixbytes-2022-11-10",
+    "protocol": "1inch",
+    "title": "Aggregation Router v5",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Aggregation router",
+      "1inch-contract"
+    ],
+    "firm": "MixBytes",
+    "date": "2022-11-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "1inch/Aggregation Router V5/1inch Aggregation Router V5 Security Audit Report.pdf",
+        "blob": "d416161b70a02d3b9e139b2a9815d7b07df6f7be",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "version": "v5",
+    "refs": [
+      {
+        "sha": "8aa5ec4b4871b1d63bb045ddb78aaf7c5dc84dfa",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "5e682c5227d9428b395041c93db0fb657b741afc",
+        "label": "Final",
+        "page": 7
+      }
+    ],
+    "indexLine": 184
+  },
+  {
+    "id": "1inch-aqua-and-swapvm-mixbytes-2026-03-27",
+    "protocol": "1inch",
+    "title": "Aqua and SwapVM",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Aqua",
+      "SwapVM",
+      "Solidity utilities",
+      "Rescuable.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-03-27",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "1inch/Aqua & Swap-VM/1inch Aqua & Swap-VM Security Audit Report.pdf",
+        "blob": "ccd9dd917800faf13f849e62fdf29a4835bb50fd",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "refs": [
+      {
+        "sha": "89cedfa608aa9fdc60d8cd936b76a540e4b9346f",
+        "label": "Aqua",
+        "page": 9
+      },
+      {
+        "sha": "e2de56b7b7c759b04060c3b4535f6e489c09a536",
+        "label": "SwapVM",
+        "page": 9
+      },
+      {
+        "sha": "38e5f8de705a8821237520ae06f3e9b0d40daf01",
+        "label": "Solidity utilities",
+        "page": 9
+      }
+    ],
+    "indexLine": 53
+  },
+  {
+    "id": "1inch-limit-order-protocol-mixbytes-2021-09-06",
+    "protocol": "1inch",
+    "title": "Limit order protocol",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Orders",
+      "LimitOrderProtocol.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2021-09-06",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "1inch/Limit Order Protocol/1Inch Limit Order Protocol Security Audit Report.pdf",
+        "blob": "b76e86425a7b3c897b2bbe83acbd32a0a155b3bf",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2021-08-20",
+    "end": "2021-09-06",
+    "refs": [
+      {
+        "sha": "a14bde6a260458de5083cee117d734221e1cbc05",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "4f9986a1b2dbc580f683f06a1519d9c554b72933",
+        "label": "Final",
+        "page": 6
+      }
+    ],
+    "indexLine": 208
+  },
+  {
+    "id": "1inch-swapvm-and-aqua-sdk-mixbytes-2026-11-06",
+    "protocol": "1inch",
+    "title": "SwapVM and Aqua SDK",
+    "networks": [
+      "Off-chain"
+    ],
+    "scope": [
+      "Aqua",
+      "SwapVM",
+      "TypeScript",
+      "Balance instructions"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-11-06",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "1inch/SwapVM & Aqua TypeScript SDK/1inch SwapVM & Aqua TypeScript SDK Security Audit Report.pdf",
+        "blob": "1aefd6e2f884162661bd2cb0e0fdbd49d3ee15b6",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2026-09-16",
+    "end": "2026-11-06",
+    "refs": [
+      {
+        "sha": "715b12b311193d6091f4bdb5f294db69a9e14596",
+        "label": "Initial",
+        "page": 9
+      },
+      {
+        "sha": "2e56b160dcfcfc0e7a3645e06d29bd160a7d4d8f",
+        "label": "Re-audit",
+        "page": 9
+      }
+    ],
+    "indexLine": 17
+  },
+  {
+    "id": "aave-configuration-and-deployment-engine-certora-2026-09",
+    "protocol": "Aave",
+    "title": "Configuration and deployment engine",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Config engine",
+      "Deploy engine",
+      "Solidity"
+    ],
+    "firm": "Certora",
+    "date": "2026-09",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-11-02_Config-and-Deploy-Engine_Certora.pdf",
+        "blob": "fab6fc13f720fa782fe424f635c10c238cd667c5",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "note": "The PDF cover is dated September. The repository filename uses November 2.",
+    "refs": [
+      {
+        "sha": "4d86c2d",
+        "label": "Initial",
+        "page": 3
+      },
+      {
+        "sha": "459d8ec",
+        "label": "Fix",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-family-accounts-trail-of-bits-2026-12-10",
+    "protocol": "Aave",
+    "title": "Family Accounts",
+    "networks": [
+      "Web"
+    ],
+    "scope": [
+      "Account management",
+      "TypeScript",
+      "Swift"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-12-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-12-aave-familyaccounts-securityreview.pdf",
+        "blob": "f53dbab9213b2bfd3fdf5bece5e5f59ad8128859",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "note": "Application review including fixes. The report lists Web as its platform.",
+    "refs": [
+      {
+        "sha": "f925d49d8219c8d362be4357faebc36b43529ecb",
+        "label": "Family Accounts",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "aave-lending-pool-trail-of-bits-2019-09-25",
+    "protocol": "Aave",
+    "title": "Lending pool",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Lending pool",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2019-09-25",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/aaveprotocol.pdf",
+        "blob": "efb1222865dbd7ef80716d8c1044e55896a96ded",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "493d75db59de33ad1f2bb13612ff8acc8654dd3d",
+        "label": "DLP",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-liquid-emodes-oxorio-2024-09-12",
+    "protocol": "Aave",
+    "title": "Liquid eModes",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Liquid eModes",
+      "Protocol contracts"
+    ],
+    "firm": "Oxorio",
+    "date": "2024-09-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2024-09-12_Oxorio_Aav3-v3.2.pdf",
+        "blob": "3624d1cfba8abc2fb899a8c83ad35853b7b63df0",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.2",
+    "refs": [
+      {
+        "sha": "a4849111a0ce57e3af1ca5cd9a9b8c6a8cdad1e0",
+        "label": "Initial",
+        "page": 9
+      },
+      {
+        "sha": "740d0a8163197a4948c959078258c12254207bef",
+        "label": "Final",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-position-managers-certora-2026-04",
+    "protocol": "Aave",
+    "title": "Position managers",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Position managers",
+      "Solidity"
+    ],
+    "firm": "Certora",
+    "date": "2026-04",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-04-06_PositionManagers_Certora.pdf",
+        "blob": "258aedd9944980cd6e928c372d01d46073976604",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4 · 0.5.11",
+    "refs": [
+      {
+        "sha": "cdacec5",
+        "label": "v0.5.11",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-updates-through-v3-0-2-sigma-prime-2023-04",
+    "protocol": "Aave",
+    "title": "Protocol updates through v3.0.2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "PR 701",
+      "PR 820",
+      "PR 822"
+    ],
+    "firm": "Sigma Prime",
+    "date": "2023-04",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2023-04-19_SigmaPrime_AaveV3-0-2.pdf",
+        "blob": "5de568eab6c7009f52a3e8285c38ca83c1f24583",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.0.1–v3.0.2",
+    "note": "Edition 3.0 adds the v3.0.2 updates to the v3.0.1 coverage in edition 2.2.",
+    "editions": [
+      {
+        "source": "aave",
+        "path": "audits/2022-12-23_SigmaPrime_AaveV3-0-1.pdf",
+        "blob": "317d9dcde97aef3e2c448028670d24f1ecaa9418",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25",
+        "date": "2022-12"
+      }
+    ],
+    "refs": [
+      {
+        "sha": "428e258",
+        "label": "PR 701",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-1-mixbytes-2024-05-02",
+    "protocol": "Aave",
+    "title": "Protocol v3.1",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "Protocol contracts"
+    ],
+    "firm": "MixBytes",
+    "date": "2024-05-02",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2024-05-02_MixBytes_AaveV3.1.pdf",
+        "blob": "0f3b45444078c94310fede94d7e65c42c18284e0",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.1.0",
+    "start": "2024-04-09",
+    "end": "2024-05-01",
+    "refs": [
+      {
+        "sha": "ec60c001358ee6ddf316f79461d21f0a1c3ed7a5",
+        "label": "Initial",
+        "page": 8
+      },
+      {
+        "sha": "1af1fc9cc8d4d0b1a7a68a4275c71ab496c3ac34",
+        "label": "Re-audit",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-2-pashov-audit-group-2024-09-15",
+    "protocol": "Aave",
+    "title": "Protocol v3.2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Core"
+    ],
+    "firm": "Pashov Audit Group",
+    "date": "2024-09-15",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2024-09-15_Pashov_Aave-v3.2.pdf",
+        "blob": "15939f52574ed8c0deb0a5049a8e23d4210ea956",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "Period on the PDF cover, year and release from the repository, scope from the assessment summary.",
+    "version": "v3.2",
+    "start": "2024-09-05",
+    "end": "2024-09-15",
+    "refs": [
+      {
+        "sha": "a4849111a0ce57e3af1ca5cd9a9b8c6a8cdad1e0",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "dd0bbecb90a53628fe15c076217eac3a7275182f",
+        "label": "Fix review",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-3-oxorio-2025-01-29",
+    "protocol": "Aave",
+    "title": "Protocol v3.3",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "PR 87"
+    ],
+    "firm": "Oxorio",
+    "date": "2025-01-29",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2025-01-29_Oxorio_Aave-v3.3.0.pdf",
+        "blob": "ce010e3573c57143af82d173df7b0b51974cd117",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.3.0",
+    "refs": [
+      {
+        "sha": "f4a12ecf6754e7aa654492550d7137871bfe8a4d",
+        "label": "Initial",
+        "page": 9
+      },
+      {
+        "sha": "21c30148d1484ddec57f5d223f530179b103cae6",
+        "label": "Final",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-4-blackthorn-2025-06-08",
+    "protocol": "Aave",
+    "title": "Protocol v3.4",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Core"
+    ],
+    "firm": "Blackthorn",
+    "date": "2025-06-08",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2025-06-12_Blackthorn-v3.4_Report.pdf",
+        "blob": "8191817102936a11bcec1017c685e9c795a6b024",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.4",
+    "start": "2025-05-27",
+    "end": "2025-06-08",
+    "refs": [
+      {
+        "sha": "bb66c4b0e3374bd4fc4c6ccd6381e659048ff6be",
+        "label": "Audited and final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-5-abdk-consulting-2025-07-18",
+    "protocol": "Aave",
+    "title": "Protocol v3.5",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Core"
+    ],
+    "firm": "ABDK Consulting",
+    "date": "2025-07-18",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2025-07-17_ABDK_Aave-v3.5.pdf",
+        "blob": "7fd48bc5c5285ef1eb1d8d5b3931d9823a896dc2",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and protocol audit directory",
+    "version": "v3.5",
+    "refs": []
+  },
+  {
+    "id": "aave-protocol-v3-5-mixbytes-2025-07-18",
+    "protocol": "Aave",
+    "title": "Protocol v3.5",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "TokenMath.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2025-07-18",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2025-07-18_MixBytes_AaveV3.5.pdf",
+        "blob": "9bd301ceb69ffde641b5ee341513fe026c786a7e",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.5",
+    "refs": [
+      {
+        "sha": "bea2689facc94d8787cbc36751d42d9248892207",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "c3e88e161b44de14f7cbbfd86749ffb8bb392260",
+        "label": "Re-audit",
+        "page": 6
+      },
+      {
+        "sha": "10ddd1a59067425fd02a6269c6e2c3f91a9227ec",
+        "label": "Second re-audit",
+        "page": 6
+      },
+      {
+        "sha": "f76f00773016f35dc1a134f090afc5923c6bcbe1",
+        "label": "Third re-audit",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-6-blackthorn-2025-10-29",
+    "protocol": "Aave",
+    "title": "Protocol v3.6",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "GenericLogic.sol"
+    ],
+    "firm": "Blackthorn",
+    "date": "2025-10-29",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2025-11-16_Blackthorn_Aave-v3.6.pdf",
+        "blob": "d36d601874604d36e0a2c3dad724d1e202e784d3",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.6",
+    "start": "2025-10-24",
+    "end": "2025-10-29",
+    "refs": [
+      {
+        "sha": "e34aaaa829078df2317ef53173101eb4db6a5757",
+        "label": "Initial",
+        "page": 2
+      },
+      {
+        "sha": "4df386b1c57381564a603fc78e0ad5663b567dae",
+        "label": "Final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-6-mixbytes-2025-12-09",
+    "protocol": "Aave",
+    "title": "Protocol v3.6",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "IncentivizedERC20.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2025-12-09",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2025-11-18_MixBytes_Aave-v3.6.pdf",
+        "blob": "f3572c511dc446854ac15e9aaf823539c5562a6e",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.6",
+    "refs": [
+      {
+        "sha": "4143c2a59e0d901e4d05a8f4fb1791d998ce3b45",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "ce5d9ef3b8ad30eb7dbbd3e16a998a1b4de8e954",
+        "label": "Re-audit",
+        "page": 5
+      },
+      {
+        "sha": "4df386b1c57381564a603fc78e0ad5663b567dae",
+        "label": "Re-audit",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-7-changes-enigma-2026-03",
+    "protocol": "Aave",
+    "title": "Protocol v3.7 changes",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Core",
+      "Interfaces"
+    ],
+    "firm": "Enigma",
+    "date": "2026-03",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2026-03-31_Enigma_Aave-v3.7.pdf",
+        "blob": "e65edd124cf57d1c53c099eb6b5899bd314f131b",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.7",
+    "refs": [
+      {
+        "sha": "1e3d70c",
+        "label": "Base",
+        "page": 3
+      },
+      {
+        "sha": "75145ad",
+        "label": "Target",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-7-mixbytes-2026-03-30",
+    "protocol": "Aave",
+    "title": "Protocol v3.7",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "BaseDelegation.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-03-30",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2026-03-26_MixBytes_Aave-v3.7.pdf",
+        "blob": "9dfd0f999107b3971c474c07eb5453b808a67a06",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "AAVE/Aave v3.7/Aave v3.7 Security Audit Report.pdf",
+        "blob": "9dfd0f999107b3971c474c07eb5453b808a67a06",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.7",
+    "refs": [
+      {
+        "sha": "922e2258c516aa72790c9fbfa1af41d0bfa4596f",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "dd1077b902ce9b990f671af3f4a4bcbf888eecd3",
+        "label": "Fix review",
+        "page": 7
+      },
+      {
+        "sha": "75145ad021c123a14d9190c67bd30e6867e22cb7",
+        "label": "Updated code",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-7-pashov-audit-group-2026-03-11",
+    "protocol": "Aave",
+    "title": "Protocol v3.7",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "IAToken.sol",
+      "IERC20WithPermit.sol"
+    ],
+    "firm": "Pashov Audit Group",
+    "date": "2026-03-11",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2026-03-27_Pashov_Aave-v3.7.pdf",
+        "blob": "2c8564dfbf6fc74521c78d574158291b1aa78084",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.7",
+    "start": "2026-03-08",
+    "end": "2026-03-11",
+    "refs": [
+      {
+        "sha": "1e3d70c4151a94166ebc59e2eaa4aff6e6ba6978",
+        "label": "Initial",
+        "page": 4
+      },
+      {
+        "sha": "75145ad021c123a14d9190c67bd30e6867e22cb7",
+        "label": "Fix review",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-openzeppelin-2021-11-01",
+    "protocol": "Aave",
+    "title": "Protocol v3",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "Protocol contracts",
+      "Interfaces"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2021-11-01",
+    "dateKind": "repository",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2021-11-01_OpenZeppelin_AaveV3.pdf",
+        "blob": "82ec1625bb598a690eb94795ffab391d6d14cf8d",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "Date from the protocol repository filename. Scope and revision from PDF page 1.",
+    "version": "v3",
+    "refs": [
+      {
+        "sha": "14f6148e21b477d78347db6a1603039c9559e275",
+        "label": "v3 Core",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-peckshield-2022-01-10",
+    "protocol": "Aave",
+    "title": "Protocol v3",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "Protocol contracts"
+    ],
+    "firm": "PeckShield",
+    "date": "2022-01-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2022-01-14_PeckShield_AaveV3.pdf",
+        "blob": "ab37429450e8fbdb7a86be36d423b627297d88fa",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3",
+    "refs": [
+      {
+        "sha": "14f6148",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "c71d57d",
+        "label": "After fixes",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-sigma-prime-2023-04",
+    "protocol": "Aave",
+    "title": "Protocol v3",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "Protocol contracts"
+    ],
+    "firm": "Sigma Prime",
+    "date": "2023-04",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2022-01-27_SigmaPrime_AaveV3.pdf",
+        "blob": "ea6e78f788c2e7b83d36053b460bd98366c49fd1",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3",
+    "note": "Report edition 2.0. The cover differs from the 2022 repository filename. OpenZeppelin dependencies were excluded.",
+    "refs": [
+      {
+        "sha": "e76882a",
+        "label": "Initial",
+        "page": 4
+      },
+      {
+        "sha": "5ea9ad8",
+        "label": "Recheck",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v3-trail-of-bits-2021-11-29",
+    "protocol": "Aave",
+    "title": "Protocol v3",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "Protocol contracts"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2021-11-29",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2022-01-07_TrailOfBits_AaveV3.pdf",
+        "blob": "ed9ede303a3d0c5424f090cdd41c0ce7fa75d672",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3",
+    "refs": [
+      {
+        "sha": "14f6148",
+        "label": "v3 Core",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "aave-protocol-v4-trail-of-bits-2026-02-10",
+    "protocol": "Aave",
+    "title": "Protocol v4",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-02-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2025-11-06_Aave-V4_TrailOfBits.pdf",
+        "blob": "2e0329f8511d8ea51f2971a8923118c561b622bd",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "tob",
+        "path": "reviews/2026-02-aave-v4-securityreview.pdf",
+        "blob": "2e0329f8511d8ea51f2971a8923118c561b622bd",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "refs": [
+      {
+        "sha": "c89769563f9d742cc8b2e70912febb6487241b40",
+        "label": "Initial",
+        "page": 9
+      },
+      {
+        "sha": "8f8a61a44694199e78d3dab5fab2a9886db1d5e2",
+        "label": "Final",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "aave-stable-rate-removal-certora-2024-10",
+    "protocol": "Aave",
+    "title": "Stable rate removal",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Stable rate removal",
+      "Formal verification"
+    ],
+    "firm": "Certora",
+    "date": "2024-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "aave",
+        "path": "audits/2024-09-10_Certora_Aave-v3.2_Stable_Rate_Removal.pdf",
+        "blob": "fffe37ebd785cc2d662bb46830db61e213b25f72",
+        "revision": "86f4239f036fc63919038e353bdbc8d8121f8b4f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3.2",
+    "refs": [
+      {
+        "sha": "be45428",
+        "label": "Reviewed code",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-tokenization-spoke-certora-2026-03",
+    "protocol": "Aave",
+    "title": "Tokenization Spoke",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Spoke",
+      "Tokenization",
+      "Solidity"
+    ],
+    "firm": "Certora",
+    "date": "2026-03",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-03-13_TokenizationSpoke_Certora.pdf",
+        "blob": "7358962e7ec6a51c3fc301abfc8de81700c80089",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4 · 0.5.9",
+    "refs": [
+      {
+        "sha": "c3b9287",
+        "label": "v0.5.9",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-tokenization-spoke-chainsecurity-2026-02-24",
+    "protocol": "Aave",
+    "title": "Tokenization Spoke",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Spoke",
+      "Tokenization",
+      "Solidity"
+    ],
+    "firm": "ChainSecurity",
+    "date": "2026-02-24",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-02-10_TokenizationSpoke_ChainSecurity.pdf",
+        "blob": "406fd57909added8dc853dbab4f56504c9c9902e",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4 · 0.5.9",
+    "refs": [
+      {
+        "sha": "4ffe2a4ed272b707faea23176d48b349afc63358",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "c3b92877ec49c791e7eaaf77afe73eabd9bb7b1e",
+        "label": "v0.5.9",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "aave-v4-access-and-contract-review-blackthorn-2026-02-24",
+    "protocol": "Aave",
+    "title": "v4 access and contract review",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "AccessManagerEnumerable.sol",
+      "NoncesKeyed.sol",
+      "Rescuable.sol"
+    ],
+    "firm": "Blackthorn",
+    "date": "2026-02-24",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-02-24_Aave-V4_Blackthorn.pdf",
+        "blob": "81c3bb54be2c1f73c5f6b9caa130467d607e4ac7",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "start": "2026-02-10",
+    "end": "2026-02-24",
+    "refs": [
+      {
+        "sha": "c3b92877ec49c791e7eaaf77afe73eabd9bb7b1e",
+        "label": "Initial",
+        "page": 2
+      },
+      {
+        "sha": "1486b5165b0ded213c5b6c1b52d046e3f221e5a4",
+        "label": "Final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "aave-v4-collaborative-audit-blackthorn-2025-10-20",
+    "protocol": "Aave",
+    "title": "v4 collaborative audit",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Hub",
+      "AssetInterestRateStrategy.sol",
+      "HubConfigurator.sol"
+    ],
+    "firm": "Blackthorn",
+    "date": "2025-10-20",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2025-10-20_Aave-V4_Blackthorn.pdf",
+        "blob": "d4edfeca96cca427edd367b840ee2ce989ddfce1",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "start": "2025-10-06",
+    "end": "2025-10-20",
+    "refs": [
+      {
+        "sha": "dc31f9a4d54c0503093ef6939e6e8a8d2586709d",
+        "label": "Initial",
+        "page": 2
+      },
+      {
+        "sha": "91bb988323a635cdf67c1fb36d039306a8a6528b",
+        "label": "Final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "aave-v4-core-assessment-certora-2026-01",
+    "protocol": "Aave",
+    "title": "v4 core assessment",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Solidity"
+    ],
+    "firm": "Certora",
+    "date": "2026-01",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-01-27_Aave-V4_Certora.pdf",
+        "blob": "6217e61daae82eee669b5d3dd796499db60f27f7",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4 · 0.5.6–0.5.8",
+    "refs": [
+      {
+        "sha": "6959e32",
+        "label": "v0.5.6",
+        "page": 3
+      },
+      {
+        "sha": "31afa65",
+        "label": "v0.5.7",
+        "page": 3
+      },
+      {
+        "sha": "cf4331d",
+        "label": "Fix review",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-v4-core-assessment-certora-2026-03",
+    "protocol": "Aave",
+    "title": "v4 core assessment",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Solidity"
+    ],
+    "firm": "Certora",
+    "date": "2026-03",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-03-09_Aave-V4_Certora.pdf",
+        "blob": "25436b8a7c8297cc243c96ed55f07065ac015bdf",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4 · 0.5.8–0.5.11",
+    "refs": [
+      {
+        "sha": "cf4331d",
+        "label": "v0.5.8",
+        "page": 3
+      },
+      {
+        "sha": "1486b51",
+        "label": "v0.5.10",
+        "page": 3
+      },
+      {
+        "sha": "cdacec5",
+        "label": "v0.5.11",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "aave-v4-hub-spoke-and-gateways-chainsecurity-2026-03-25",
+    "protocol": "Aave",
+    "title": "v4 hub, spoke and gateways",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Hub",
+      "Spoke",
+      "HubConfigurator.sol",
+      "AssetInterestRateStrategy.sol",
+      "AccessManagerEnumerable.sol",
+      "SignatureGateway.sol",
+      "NativeTokenGateway.sol"
+    ],
+    "firm": "ChainSecurity",
+    "date": "2026-03-25",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v4",
+        "path": "audits/2026-03-23_Aave-V4_ChainSecurity.pdf",
+        "blob": "9e073b68efb2ec3e9636a8ac80789a71aab7d8fb",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4 · 0.5.11",
+    "note": "The March assessment extends the February version table. Read both reports for the full review history.",
+    "editions": [
+      {
+        "source": "v4",
+        "path": "audits/2026-01-28_Aave-V4_ChainSecurity.pdf",
+        "blob": "6e421af72ef03fb73eb720d94ad92e32ab9268ed",
+        "revision": "1feac3f66307e62d62fab285d6e68d5634bb96fd",
+        "verified": "2026-12-25",
+        "date": "2026-02-19"
+      }
+    ],
+    "refs": [
+      {
+        "sha": "dc31f9a4d54c0503093ef6939e6e8a8d2586709d",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "6959e3219b5506bf2acae18551cbb2a68a5b8fba",
+        "label": "v0.5.6",
+        "page": 6
+      },
+      {
+        "sha": "31afa65a91f99ca7ec0437a1b438f65d3261d164",
+        "label": "v0.5.7",
+        "page": 6
+      },
+      {
+        "sha": "c3b92877ec49c791e7eaaf77afe73eabd9bb7b1e",
+        "label": "v0.5.9",
+        "page": 6
+      },
+      {
+        "sha": "1486b5165b0ded213c5b6c1b52d046e3f221e5a4",
+        "label": "v0.5.10",
+        "page": 6
+      },
+      {
+        "sha": "cdacec509e4f848bff1a5556f503afa83eee3b79",
+        "label": "v0.5.11",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-arbos-60-and-61-trail-of-bits-2026-07-10",
+    "protocol": "Arbitrum",
+    "title": "ArbOS 60 and 61",
+    "networks": [
+      "Arbitrum"
+    ],
+    "scope": [
+      "Nitro",
+      "ArbOS",
+      "Governance"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-07-10",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-07-offchainlabs-arbitrumarbos6061-securityreview.pdf",
+        "blob": "7dc659c80c936f55c3dd3da2a9b7e403a7ec4e78",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "version": "ArbOS 60/61",
+    "refs": [
+      {
+        "sha": "746bda2febea6b160f56267f0727cf0bc21e9eb7",
+        "label": "Nitro",
+        "page": 4
+      },
+      {
+        "sha": "26d4dc21f9597fcc345c5ff1eb3355eb7444cae4",
+        "label": "Nitro",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-block-hash-pusher-trail-of-bits-2025-06-02",
+    "protocol": "Arbitrum",
+    "title": "Block hash pusher",
+    "networks": [
+      "Arbitrum"
+    ],
+    "scope": [
+      "Block hash pusher",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2025-06-02",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2025-06-offchain-arbitrum-block-hash-pusher-securityreview.pdf",
+        "blob": "9598a8d37d7b42e8f75934a0ee82906138402072",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "f7c2973a59b513729f54b03b42e3a9029085b61f",
+        "label": "Block hash pusher",
+        "page": 4
+      },
+      {
+        "sha": "697ace304f720f90fb4730891635c49cd8327827",
+        "label": "Block hash pusher",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-chain-genesis-file-generator-trail-of-bits-2025-12-01",
+    "protocol": "Arbitrum",
+    "title": "Chain genesis file generator",
+    "networks": [
+      "Arbitrum",
+      "EVM"
+    ],
+    "scope": [
+      "Genesis configuration",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2025-12-01",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2025-12-offchain-arbitrum-chains-genesis-generator-securityreview.pdf",
+        "blob": "6e83e08c9eab819e2260d6ec024934599714375f",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "59f69a966d343f089d106c931f2ce9c7ee1218d6",
+        "label": "Generator",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-governance-upgrades-trail-of-bits-2024-01-16",
+    "protocol": "Arbitrum",
+    "title": "Governance upgrades",
+    "networks": [
+      "Arbitrum",
+      "EVM"
+    ],
+    "scope": [
+      "Governance",
+      "PR 231",
+      "PR 233",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2024-01-16",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2024-01-offchainarbitrum-securityreview.pdf",
+        "blob": "d9311ff4a876502a8e7d7a1193491b5101ee1650",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "d50318e",
+        "label": "PR 231 base",
+        "page": 9
+      },
+      {
+        "sha": "5be7268",
+        "label": "PR 231 target",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-l1-voting-system-trail-of-bits-2026-11-12",
+    "protocol": "Arbitrum",
+    "title": "L1 voting system",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Governance",
+      "L1 voting",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-11-12",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-11-offchainlabs-l1votingsystem-securityreview.pdf",
+        "blob": "78e18fbc48f129c31aa8616856280aa03985e76f",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "596cd010fb16b5c0cf6c2dacb1872751920e2175",
+        "label": "PR 9",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-mint-and-burn-precompile-trail-of-bits-2025-06-02",
+    "protocol": "Arbitrum",
+    "title": "Mint and burn precompile",
+    "networks": [
+      "Arbitrum"
+    ],
+    "scope": [
+      "Nitro PR 3186",
+      "Nitro contracts PRs 335 and 339",
+      "Go",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2025-06-02",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2025-06-offchain-arbitrum-mint-burn-precompile-securityreview.pdf",
+        "blob": "bd4deaba2ce890007f59be89ae5866898371b593",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "version": "PR 3186",
+    "refs": []
+  },
+  {
+    "id": "arbitrum-quorum-changes-trail-of-bits-2026-02-18",
+    "protocol": "Arbitrum",
+    "title": "Quorum changes",
+    "networks": [
+      "Arbitrum"
+    ],
+    "scope": [
+      "Governance",
+      "Quorum"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-02-18",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-02-offchain-arbitrum-quorum-changes-securityreview.pdf",
+        "blob": "f10ee8618868694ad83079dbc7cb101551b5c918",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "74e32d4c2baf07918b3367eecb70c1f8786bb79a",
+        "label": "Governance",
+        "page": 4
+      },
+      {
+        "sha": "1ee03ed990a1b3c06e6b4e91503c4d245bb42a8f",
+        "label": "Governance",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-stylus-permissioned-deployer-trail-of-bits-2026-11-06",
+    "protocol": "Arbitrum",
+    "title": "Stylus permissioned deployer",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Stylus",
+      "Deployment",
+      "Nitro contracts"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-11-06",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-11-offchain-stylus-permissioned-deployer-securityreview.pdf",
+        "blob": "a47b98e8094b3dff1f510f24e69a56b500987290",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "3c31811787912aacdb17de44feb1f67ea85d04b2",
+        "label": "Nitro contracts",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-stylus-trail-of-bits-2024-06-10",
+    "protocol": "Arbitrum",
+    "title": "Stylus",
+    "networks": [
+      "Arbitrum"
+    ],
+    "scope": [
+      "Stylus",
+      "Rust",
+      "Stylus contracts"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2024-06-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2024-05-offchain-arbitrumstylus-securityreview.pdf",
+        "blob": "66c10c6cce96eb96bef2dcf6eec30b33512ff8ba",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "fc0a69d",
+        "label": "Weeks 1–2",
+        "page": 11
+      },
+      {
+        "sha": "0509a98",
+        "label": "Weeks 3–6",
+        "page": 11
+      },
+      {
+        "sha": "3d3cc66",
+        "label": "Week 7",
+        "page": 11
+      },
+      {
+        "sha": "233660e",
+        "label": "Week 8",
+        "page": 11
+      },
+      {
+        "sha": "1d507c3",
+        "label": "Week 9",
+        "page": 11
+      },
+      {
+        "sha": "4d47f3cfb",
+        "label": "Weeks 10–11",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "arbitrum-token-bridge-creator-trail-of-bits-2024-07-29",
+    "protocol": "Arbitrum",
+    "title": "Token bridge creator",
+    "networks": [
+      "Arbitrum",
+      "EVM"
+    ],
+    "scope": [
+      "Token bridge",
+      "PR 16",
+      "PR 21",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2024-07-29",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2023-12-offchain-labs-arbitrum-token-bridge-creator-securityreview.pdf",
+        "blob": "198bb365d758494636136feb835f3e158d2c5811",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "ca71072",
+        "label": "PR 16 base",
+        "page": 6
+      },
+      {
+        "sha": "ed24e1e",
+        "label": "PR 16 target",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "balancer-balancer-core-trail-of-bits-2020-03-05",
+    "protocol": "Balancer",
+    "title": "Balancer Core",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core contracts",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2020-03-05",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/BalancerCore.pdf",
+        "blob": "92b9f93491e84045b49f5b8d59f565c3351dbe62",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "942a51e202cc5bf9158bad77162bc72aa0a8afaf",
+        "label": "Core",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "balancer-balancer-v2-trail-of-bits-2021-04-05",
+    "protocol": "Balancer",
+    "title": "Balancer v2",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Smart contracts",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2021-04-05",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2021-04-balancer-balancerv2-securityreview.pdf",
+        "blob": "0c5c79c88e3cd730b58564f7bf034223812373a7",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "version": "v2",
+    "start": "2021-03-22",
+    "end": "2021-04-02",
+    "refs": [
+      {
+        "sha": "2c84113",
+        "label": "Balancer v2",
+        "page": 4
+      },
+      {
+        "sha": "bce652f",
+        "label": "Balancer v2",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "balancer-balancer-v3-vault-and-contracts-trail-of-bits-2024-12-11",
+    "protocol": "Balancer",
+    "title": "Balancer v3 vault and contracts",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Vault",
+      "Smart contracts",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2024-12-11",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2024-12-balancer-v3-securityreview.pdf",
+        "blob": "96427c0337caf57cfe47b4e7c8b12ca570998113",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "version": "v3",
+    "refs": [
+      {
+        "sha": "a24ebf0141e9350a42639d8593c1436241deae59",
+        "label": "August vault",
+        "page": 11
+      },
+      {
+        "sha": "184494da6351fc9daf61b738ea2ed7da63694ee8",
+        "label": "September contracts",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "balancer-managed-pools-trail-of-bits-2022-12-05",
+    "protocol": "Balancer",
+    "title": "Managed pools",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Weighted pools",
+      "Managed pools",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2022-12-05",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2022-10-balancerlabs-managedpoolsmartcontracts-securityreview.pdf",
+        "blob": "4038586fa8512faad392dc9d01d851ea35662ccc",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "20045fc39d83a60ea9910b5bbe58f0251c99b842",
+        "label": "Managed pools",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "berachain-airdrop-contracts-zellic-2024-12-23",
+    "protocol": "Berachain",
+    "title": "Airdrop contracts",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Bera contracts",
+      "ClaimBatchProcessor",
+      "StreamingNFT",
+      "Distributor1"
+    ],
+    "firm": "Zellic",
+    "date": "2024-12-23",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Berachain Airdrop - Zellic Audit Report.pdf",
+        "blob": "8d940508b8bae62e3b6e71134b4da1a060088211",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "4ee236909df1fa7dfda25986d17750159dfded01",
+        "label": "Bera contracts",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "berachain-bend-v2-zellic-2025-09-08",
+    "protocol": "Berachain",
+    "title": "BEND v2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "MetaFeePartitioner.sol",
+      "MetaMorphoV1_1.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2025-09-08",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Berachain BEND v2 - Zellic Audit Report.pdf",
+        "blob": "816b04598a5fb678fc4cc23523a4a2ccdf29faeb",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "ff447631",
+        "label": "Target",
+        "page": 9
+      },
+      {
+        "sha": "1aa3c467",
+        "label": "Target",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "berachain-honey-patch-review-zellic-2026-02-13",
+    "protocol": "Berachain",
+    "title": "Honey patch review",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Honey.sol",
+      "HoneyFactory.sol",
+      "EIP-3009",
+      "EIP-2612"
+    ],
+    "firm": "Zellic",
+    "date": "2026-02-13",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Berachain Honey (EIP-3009) - Zellic Audit Report.pdf",
+        "blob": "9bccbb4df3157b40281458ddfe693a986ef10355",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "fb6098d89719165a4ce2efba7a93f984b4d3906f",
+        "label": "PR 93",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "catapult-pult-oft-bridge-mixbytes-2026-11-10",
+    "protocol": "Catapult",
+    "title": "PULT OFT bridge",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "PultOFT.sol",
+      "PultOFTAdapter.sol",
+      "CatapultTrade.sol",
+      "PultFee.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-11-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Catapult/PULT OFT Bridge/Catapult PULT OFT Bridge Security Audit Report.pdf",
+        "blob": "6d9f6c6fe410401fb0d32b81e0cdf347e2ba4f54",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2026-10-28",
+    "end": "2026-11-02",
+    "refs": [
+      {
+        "sha": "525c08247005b062a5e3ef054db893cbd0c9ca92",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "42cc9353841eea7cf5d11676bbffcb853ddc78b4",
+        "label": "Re-audit",
+        "page": 5
+      }
+    ],
+    "indexLine": 15
+  },
+  {
+    "id": "celestia-ibc-packet-forwarding-zellic-2024-08-13",
+    "protocol": "Celestia",
+    "title": "IBC packet forwarding",
+    "networks": [
+      "Cosmos"
+    ],
+    "scope": [
+      "IBC",
+      "PacketForwardMiddleware",
+      "Go"
+    ],
+    "firm": "Zellic",
+    "date": "2024-08-13",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Celestia Packet Forward Middleware - Zellic Audit Report.pdf",
+        "blob": "ffcd201effae0019d7db12b6fb8dd62464947e4d",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "26d8080d75662ea2f1155fce446ebda7a915d521",
+        "label": "IBC apps",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "cnear-cnear-contracts-trail-of-bits-2026-08-14",
+    "protocol": "cNEAR",
+    "title": "cNEAR contracts",
+    "networks": [
+      "NEAR"
+    ],
+    "scope": [
+      "cNEAR",
+      "Rust"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-08-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-09-cnear-securityreview.pdf",
+        "blob": "f9a283b931ef0c5f1fa4b3470348e239f1f5a9f4",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "c1944263327d8b4cb0b640824b33f37f78d7108d",
+        "label": "cNEAR",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "cosmos-sdk-liquid-staking-module-zellic-2024-11-27",
+    "protocol": "Cosmos SDK",
+    "title": "Liquid staking module",
+    "networks": [
+      "Cosmos"
+    ],
+    "scope": [
+      "Staking",
+      "Distribution",
+      "Slashing"
+    ],
+    "firm": "Zellic",
+    "date": "2024-11-27",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Cosmos SDK Liquid Stake Module - Zellic Audit Report.pdf",
+        "blob": "e860d9fdad850dc683ee99e7db642f95ba26cd13",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "ec58adf8e2fa4149c093d871d2fd398ca508525a",
+        "label": "Cosmos SDK",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "cosmos-sdk-sign-mode-textual-zellic-2023-05-23",
+    "protocol": "Cosmos SDK",
+    "title": "Sign Mode Textual",
+    "networks": [
+      "Cosmos"
+    ],
+    "scope": [
+      "Cosmos SDK",
+      "Ledger",
+      "Textual signing"
+    ],
+    "firm": "Zellic",
+    "date": "2023-05-23",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Cosmos SDK Sign Mode Textual - Zellic Audit Report.pdf",
+        "blob": "cb2daf3f056e16c2c1300e3b62828c873818378b",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "a8dceddad91cf0b00b20c4f7d4260583719a6403",
+        "label": "Cosmos SDK",
+        "page": 8
+      },
+      {
+        "sha": "d25ab48ebe5237a7553e9068b25eac88a7860f1a",
+        "label": "Ledger Cosmos Go",
+        "page": 8
+      },
+      {
+        "sha": "e24a884915e2a275cc2b271096194fc2a0eab678",
+        "label": "Ledger Cosmos",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "dia-genesis-staking-mixbytes-2024-12-03",
+    "protocol": "DIA",
+    "title": "Genesis staking",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Staking",
+      "Genesis"
+    ],
+    "firm": "MixBytes",
+    "date": "2024-12-03",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "DIA/Genesis Staking/DIA Genesis Staking Security Audit Report.pdf",
+        "blob": "768f1d4f37e48637db373f97647b2beb22d80395",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "refs": [
+      {
+        "sha": "6ee4beee6cbcdb3b7e7ea1feb9a8b1192bc8c8ba",
+        "label": "Initial",
+        "page": 9
+      },
+      {
+        "sha": "d1aa7ee0ea9ff1a256c65d30a6ff635edb9cd180",
+        "label": "Re-audit",
+        "page": 9
+      }
+    ],
+    "indexLine": 126
+  },
+  {
+    "id": "dia-lumina-staking-mixbytes-2025-06-20",
+    "protocol": "DIA",
+    "title": "Lumina staking",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Staking",
+      "DIAExternalStaking.sol",
+      "Rewards"
+    ],
+    "firm": "MixBytes",
+    "date": "2025-06-20",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "DIA/Lumina Staking/DIA Lumina Staking Security Audit Report.pdf",
+        "blob": "a4cdc48748191578c2b144506e9e8c7403257e4d",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2025-05-22",
+    "end": "2025-06-18",
+    "refs": [
+      {
+        "sha": "50b709199461ae48e3186d5a04cd22eff39ebcf5",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "dfd0bb6dc60735ed6983ee2aa4b10c7fac875ff6",
+        "label": "Re-audit",
+        "page": 7
+      }
+    ],
+    "indexLine": 100
+  },
+  {
+    "id": "dia-oracle-v3-mixbytes-2026-09-11",
+    "protocol": "DIA",
+    "title": "Oracle v3",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Oracles",
+      "DIAOracleV3.sol",
+      "DIAOracleV3Meta.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-09-11",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "DIA/DIA Oracle V3/DIA Oracle V3 Security Audit Report.pdf",
+        "blob": "3b568520396a88d9e178e34bbb776d9618936a1a",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "version": "v3",
+    "start": "2026-03-04",
+    "end": "2026-09-08",
+    "refs": [
+      {
+        "sha": "15e9049f57602bcb673fbcc8006ad6076470f8f4",
+        "label": "Initial",
+        "page": 8
+      },
+      {
+        "sha": "00bf59d5bd7153a549cedb09712eacd1caf74a2a",
+        "label": "Initial",
+        "page": 8
+      },
+      {
+        "sha": "ff2ea102744ba3e027a23234397bbd92aae747d2",
+        "label": "Re-audit",
+        "page": 8
+      }
+    ],
+    "indexLine": 22
+  },
+  {
+    "id": "drift-protocol-v1-zellic-2022-02-16",
+    "protocol": "Drift",
+    "title": "Protocol v1",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Protocol contracts",
+      "Drift v1"
+    ],
+    "firm": "Zellic",
+    "date": "2022-02-16",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Drift Protocol Audit Report.pdf",
+        "blob": "88ad5118f22fd732c1076e762fb4cc39d7044e05",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v1",
+    "refs": [
+      {
+        "sha": "70e9ef1f079a69bcc158fa8dbad6507654ec75b6",
+        "label": "Protocol",
+        "page": 6
+      },
+      {
+        "sha": "f0016ce758a8b6ee1b01f43eeac4208d1505d61f",
+        "label": "Protocol",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "ethena-eusd-contracts-zellic-2023-07-05",
+    "protocol": "Ethena",
+    "title": "eUSD contracts",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "EthenaStaking",
+      "EthenaMinting",
+      "Lending"
+    ],
+    "firm": "Zellic",
+    "date": "2023-07-05",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Ethena - Zellic Audit Report.pdf",
+        "blob": "ecd2edb3d8c747b5c8a211638991934f67762833",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "d97c57917d95234787aad0db233c303d95bc9355",
+        "label": "Ethena",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "ether-fi-liquifier-zellic-2024-01-11",
+    "protocol": "ether.fi",
+    "title": "Liquifier",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Liquifier",
+      "Solidity"
+    ],
+    "firm": "Zellic",
+    "date": "2024-01-11",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "ether.fi - Zellic Audit Report.pdf",
+        "blob": "5cf4338071bafe252589b2f63c9121b4cf24d742",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "912a4d5a4873a92978ddceec774c3cc21ffd0fa5",
+        "label": "Application contracts",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "euler-evk-periphery-mixbytes-2025-04-22",
+    "protocol": "Euler",
+    "title": "EVK periphery",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Governor",
+      "CapRiskSteward.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2025-04-22",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Euler/EVK Periphery/Euler EVK Periphery Security Audit Report.pdf",
+        "blob": "4be08f3c26044490d13741ce0677ca8e90be3e28",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2025-04-02",
+    "end": "2025-04-14",
+    "refs": [
+      {
+        "sha": "a438c1e910f7292adbd527b4ea72742d3f736f23",
+        "label": "Initial",
+        "page": 4
+      },
+      {
+        "sha": "dfaf4e9499c78d4eee42437f0e9a6e70fcf2cc3b",
+        "label": "Re-audit",
+        "page": 5
+      }
+    ],
+    "indexLine": 111
+  },
+  {
+    "id": "euler-reward-streams-mixbytes-2024-09-05",
+    "protocol": "Euler",
+    "title": "Reward streams",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Reward streams",
+      "Rewards"
+    ],
+    "firm": "MixBytes",
+    "date": "2024-09-05",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Euler/Reward-Streams/Euler Reward-Streams Security Audit Report.pdf",
+        "blob": "16b1729e62c3b3216cde9a54cbcbad9f6ffca1ed",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "refs": [
+      {
+        "sha": "95783173eff4668bb177eeefd9e8a9dc1a44669c",
+        "label": "Initial",
+        "page": 8
+      },
+      {
+        "sha": "92b946d4a089f03ac56a0735b92f1270bab215da",
+        "label": "Re-audit",
+        "page": 8
+      }
+    ],
+    "indexLine": 137
+  },
+  {
+    "id": "flare-fassets-patch-zellic-2025-10-20",
+    "protocol": "Flare",
+    "title": "FAssets patch",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "FAssets",
+      "Agent owner registry",
+      "Agent vault"
+    ],
+    "firm": "Zellic",
+    "date": "2025-10-20",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Flare FAsset Review - Zellic Audit Report.pdf",
+        "blob": "c984b30ed4fa103942ec7ffa62caec7bec618a4b",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "0abdb6c4",
+        "label": "Base",
+        "page": 4
+      },
+      {
+        "sha": "a70e821193c686f8721c46121d37991d7521d478",
+        "label": "Target",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "flare-fassets-v1-3-patch-zellic-2026-03-31",
+    "protocol": "Flare",
+    "title": "FAssets v1.3 patch",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "FAssets",
+      "Agent owner registry",
+      "Agent vault"
+    ],
+    "firm": "Zellic",
+    "date": "2026-03-31",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Flare FAssets V1.3 - Zellic Audit Report.pdf",
+        "blob": "9d0fceb6f518cc41ea22e0cb99fe606862abe35c",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v1.3",
+    "refs": [
+      {
+        "sha": "4c52db6",
+        "label": "Base",
+        "page": 8
+      },
+      {
+        "sha": "d54b04c8fa7201f038f00121af3ef9e2d4f58cf9",
+        "label": "Target",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "flare-relay-network-diff-zellic-2026-09-14",
+    "protocol": "Flare",
+    "title": "Relay network diff",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Relay network",
+      "Relay.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2026-09-14",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Flare Relay Network Diff - Zellic Audit Report.pdf",
+        "blob": "36a7553c9b3c526b208e5bd49a7229b8c5b61570",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "e75cabb",
+        "label": "Base",
+        "page": 5
+      },
+      {
+        "sha": "13c8654014ef0f852cb3f3b1db162f9669a605ce",
+        "label": "Target",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "flare-solana-oft-zellic-2026-07-31",
+    "protocol": "Flare",
+    "title": "Solana OFT",
+    "networks": [
+      "Solana",
+      "EVM"
+    ],
+    "scope": [
+      "OFT adapter",
+      "Rust",
+      "Solidity"
+    ],
+    "firm": "Zellic",
+    "date": "2026-07-31",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Flare Solana OFT - Zellic Audit Report.pdf",
+        "blob": "515d1e3d08a5c6d2f52ea35cb668f3ea93236c35",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "399483f1d20b860a64a16deb9cbb31f5481ba580",
+        "label": "FAsset OFT",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "frax-frxusd-ecosystem-zellic-2026-10-19",
+    "protocol": "Frax",
+    "title": "frxUSD ecosystem",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "FrxUSD.sol",
+      "SfrxUSD.sol",
+      "SfrxUSD2.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2026-10-19",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "frxUSD Ecosystem - Zellic Audit Report.pdf",
+        "blob": "74db8411a270c7cea0c29e2d6431757b7e3da16a",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "f0f24fb59fb2ea234afc38e5bb45aeee54c76768",
+        "label": "Frax tokens",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "gearbox-account-factory-diff-mixbytes-2026-08-07",
+    "protocol": "Gearbox",
+    "title": "Account factory diff",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core v3",
+      "DefaultAccountFactoryV3.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-08-07",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Gearbox Protocol/Gearbox core v3 Account Factory Diff/Gearbox core-v3 Account Factory Diff Security Audit Report.pdf",
+        "blob": "eecef2b2e6da96bf2909836d1117959919655772",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "version": "v3",
+    "start": "2026-08-03",
+    "end": "2026-08-07",
+    "refs": [
+      {
+        "sha": "510fc6541c3767ce825929b4c311826fe81d6fa5",
+        "label": "Diff base",
+        "page": 5
+      },
+      {
+        "sha": "b2d6a42874f73fa3d3c17402bfa230ea628f663b",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "d47bf89eeb87ffa8699ed73f75892dc68f6fae14",
+        "label": "Re-audit",
+        "page": 4
+      }
+    ],
+    "indexLine": 30
+  },
+  {
+    "id": "gearbox-midas-integration-mixbytes-2025-10-30",
+    "protocol": "Gearbox",
+    "title": "Midas integration",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Midas",
+      "MidasRedemptionVaultAdapter.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2025-10-30",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Gearbox Protocol/Gearbox Midas Integration/Gearbox Midas Integration Security Audit Report.pdf",
+        "blob": "0d2a9f2133dc4f83aa11d1961c04973e03889341",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2025-10-23",
+    "end": "2025-10-30",
+    "refs": [
+      {
+        "sha": "e53ff92202fe2a16d12ec28617d4356666ef95dc",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "cd8f68dd72ccb27eb0251c14759f6c8dc75358fc",
+        "label": "Reviewed",
+        "page": 5
+      }
+    ],
+    "indexLine": 84
+  },
+  {
+    "id": "gearbox-midas-integration-update-mixbytes-2026-12-21",
+    "protocol": "Gearbox",
+    "title": "Midas integration update",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Midas",
+      "mTokens",
+      "MidasDepositGateway.sol",
+      "LiquidationChecksTrait.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-12-21",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Gearbox Protocol/Midas Integration Update/Gearbox Protocol Midas Integration Update Security Audit Report.pdf",
+        "blob": "a9781862e62e77adf92faa7143ac615ab934e177",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "version": "Integrations v3",
+    "start": "2026-12-07",
+    "end": "2026-12-20",
+    "refs": [
+      {
+        "sha": "22754fff8278c5338e5ff0249d9c37d4680186f4",
+        "label": "Diff base",
+        "page": 7
+      },
+      {
+        "sha": "f85bd93ad043a8d7b217f7a917b56197152e1b43",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "537d5f08b3d13c84a91e61556ff9f5c2db3f0518",
+        "label": "Final re-audit",
+        "page": 7
+      }
+    ],
+    "indexLine": 6
+  },
+  {
+    "id": "gearbox-midas-rwa-integration-mixbytes-2026-08-14",
+    "protocol": "Gearbox",
+    "title": "Midas RWA integration",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Midas",
+      "CACheckerTrait.sol",
+      "RWA"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-08-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Gearbox Protocol/Integrations-v3 (Midas RWA)/Gearbox Protocol integrations-v3 (Midas RWA) Security Audit Report.pdf",
+        "blob": "c188d9beb16797ab6fa8ca28ee5e7836b7238494",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "version": "Integrations v3",
+    "start": "2026-08-06",
+    "end": "2026-08-14",
+    "refs": [
+      {
+        "sha": "e56429547af7f9452d5d552b419d07079d2695c4",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "38ee0623547f9d0df65bddea62e26751c9bae1a7",
+        "label": "Re-audit",
+        "page": 3
+      },
+      {
+        "sha": "22754fff8278c5338e5ff0249d9c37d4680186f4",
+        "label": "Update",
+        "page": 7
+      }
+    ],
+    "indexLine": 29
+  },
+  {
+    "id": "gearbox-price-feeds-and-signature-degen-nft-mixbytes-2026-11-19",
+    "protocol": "Gearbox",
+    "title": "Price feeds and Signature Degen NFT",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Oracles",
+      "FixedRateWindowPriceFeed.sol",
+      "MedianPriceFeed.sol",
+      "NFT"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-11-19",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Gearbox Protocol/Price Feeds and Signature Degen NFT/Gearbox Price Feeds and Signature Degen NFT.pdf",
+        "blob": "e8d7bb9bb5e8eeb7148bb38c4c78a74e71b776f2",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2026-11-16",
+    "end": "2026-11-19",
+    "refs": [
+      {
+        "sha": "52ad93865669680f19360819c7390248308a15d2",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "6fed941323c5e4a5b40a499bdf7428b4c8f9da60",
+        "label": "Initial",
+        "page": 7
+      },
+      {
+        "sha": "391546a28c8b13ec134a6960b79e0e7bf09c00e4",
+        "label": "Re-audit",
+        "page": 5
+      },
+      {
+        "sha": "9b74e7b8c483b8bca0b97813de899675d346006e",
+        "label": "Final re-audit",
+        "page": 5
+      }
+    ],
+    "indexLine": 10
+  },
+  {
+    "id": "gearbox-securitize-rwa-integration-mixbytes-2026-08-24",
+    "protocol": "Gearbox",
+    "title": "Securitize RWA integration",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Securitize",
+      "SecuritizeLiquidator.sol",
+      "RWA"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-08-24",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Gearbox Protocol/Integrations-v3 (Securitize RWA)/Gearbox Protocol integrations-v3 (Securitize RWA) Security Audit Report.pdf",
+        "blob": "7eea73b5354faaa59d7ea2906abbd4d3c27feb71",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "version": "Integrations v3",
+    "start": "2026-08-10",
+    "end": "2026-08-24",
+    "refs": [
+      {
+        "sha": "e56429547af7f9452d5d552b419d07079d2695c4",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "22754fff8278c5338e5ff0249d9c37d4680186f4",
+        "label": "Re-audit",
+        "page": 6
+      },
+      {
+        "sha": "744a4f64a3fd711768ddce55d190e04513cd36f2",
+        "label": "Update",
+        "page": 5
+      }
+    ],
+    "indexLine": 28
+  },
+  {
+    "id": "gensyn-delphi-lmsr-markets-trail-of-bits-2026-09-17",
+    "protocol": "Gensyn",
+    "title": "Delphi LMSR markets",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Markets",
+      "Automated settlement",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-09-17",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-09-gensyn-delphi-lmsr-markets-automated-settlement-securityreview.pdf",
+        "blob": "fdf642e4bce0c7343b09ab92a993a347441fb377",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "4e312c176cb822d78a825b753cc647ac434298a2",
+        "label": "Smart contracts",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "gensyn-token-minting-cap-trail-of-bits-2026-09-17",
+    "protocol": "Gensyn",
+    "title": "Token minting cap",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Token issuance",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-09-17",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-09-gensyn-token-minting-cap-securityreview.pdf",
+        "blob": "aceb74eabbf1b7a583828d3a886fe76a8d7b6b43",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "0f896fcaab17ceb9424eef016a60a9fd5d761ff1",
+        "label": "Smart contracts",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "hyperlane-starknet-contracts-zellic-2024-07-09",
+    "protocol": "Hyperlane",
+    "title": "Starknet contracts",
+    "networks": [
+      "Starknet"
+    ],
+    "scope": [
+      "Cairo",
+      "lib.cairo",
+      "interfaces.cairo"
+    ],
+    "firm": "Zellic",
+    "date": "2024-07-09",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Hyperlane Starknet - Zellic Audit Report.pdf",
+        "blob": "5f36f56f0187d37633a69f9764dbbd2292a97f86",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "f61ee04079a7446ab4fcdaf789635d5ac4282dc8",
+        "label": "Starknet",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "hyperliquid-bridge-contracts-zellic-2023-08-14",
+    "protocol": "Hyperliquid",
+    "title": "Bridge contracts",
+    "networks": [
+      "Arbitrum"
+    ],
+    "scope": [
+      "Bridge2",
+      "Signature",
+      "Solidity"
+    ],
+    "firm": "Zellic",
+    "date": "2023-08-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Hyperliquid - Zellic Audit Report.pdf",
+        "blob": "57d3676a26f7d8f9784a53a934f1aa5dad150ac8",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "43b5267c58778e5e24640c9abac06cb608d63c40",
+        "label": "Contracts",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "hyperliquid-bridge-patch-zellic-2023-11-27",
+    "protocol": "Hyperliquid",
+    "title": "Bridge patch",
+    "networks": [
+      "Arbitrum"
+    ],
+    "scope": [
+      "Bridge2",
+      "Signature",
+      "Solidity"
+    ],
+    "firm": "Zellic",
+    "date": "2023-11-27",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Hyperliquid November - Zellic Audit Report.pdf",
+        "blob": "eddb60d63c7caa6c3c75e5d6782981b3dbd92ceb",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "204f017e52954d9c6814f1427bb66aa78bc6c07c",
+        "label": "Patch",
+        "page": 8
+      },
+      {
+        "sha": "2ad53ac96bd6103b4194ace23041fc20fedd96a9",
+        "label": "Patch",
+        "page": 8
+      },
+      {
+        "sha": "9189a7ddeb410e835548c1190414949f04311bfa",
+        "label": "Patch",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "layerzero-dvn-contracts-zellic-2024-03-14",
+    "protocol": "LayerZero",
+    "title": "DVN contracts",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "DVN",
+      "Message library",
+      "Axelar adapter"
+    ],
+    "firm": "Zellic",
+    "date": "2024-03-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero DVN - Zellic Audit Report.pdf",
+        "blob": "9d35019f227e992edd33db079f99dabfe03720bc",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "8feea92f6d7b89b269be4dfc5f0c0a2eb80d55ed",
+        "label": "Monorepo",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "layerzero-endpoint-v2-verifier-network-zellic-2023-08-25",
+    "protocol": "LayerZero",
+    "title": "Endpoint v2 verifier network",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Endpoint",
+      "Message library",
+      "VerifierNetwork.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2023-08-25",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero Endpoint V2 (VerifierNetwork) - Zellic Audit Report.pdf",
+        "blob": "d298b05cd3e971fd786139b93e733a3678df387e",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "d5ae9e51e56b3e0d8b514715360dcc1ec8ed5621",
+        "label": "Monorepo",
+        "page": 7
+      },
+      {
+        "sha": "7a3ce889",
+        "label": "Patch",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "layerzero-endpoint-v2-zellic-2023-12-13",
+    "protocol": "LayerZero",
+    "title": "Endpoint v2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Endpoint",
+      "LayerZero v2"
+    ],
+    "firm": "Zellic",
+    "date": "2023-12-13",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero Endpoint V2 - Zellic Audit Report.pdf",
+        "blob": "3b6702df19e494dcb3618fea150f433ea3c50cc8",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "b68547b05ac540944697b220163291aeb69f6e92",
+        "label": "Monorepo",
+        "page": 8
+      },
+      {
+        "sha": "c71f996b3f8c6ae34e0cf1f4b37b9d9f4479d556",
+        "label": "Patch",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "layerzero-oapp-and-oft-zellic-2024-06-12",
+    "protocol": "LayerZero",
+    "title": "OApp and OFT",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "OApp",
+      "OFT",
+      "Solidity"
+    ],
+    "firm": "Zellic",
+    "date": "2024-06-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero OApp & OFT - Zellic Audit Report.pdf",
+        "blob": "b8634abc3b6f543512119e04c5d74694966e4556",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "8e818f95b26ddd16e34c289de15cd44e86198480",
+        "label": "Monorepo",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "layerzero-solana-endpoint-zellic-2024-07-23",
+    "protocol": "LayerZero",
+    "title": "Solana endpoint",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Endpoint",
+      "Message library",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2024-07-23",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero Solana Endpoint - Zellic Audit Report.pdf",
+        "blob": "5cad616fbc432511dd8c4b2edd470b30539b4a6a",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "a177aae588eaf0fa9401b86ecb8345c6508fef74",
+        "label": "Monorepo",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "layerzero-starknet-endpoint-zellic-2025-09-30",
+    "protocol": "LayerZero",
+    "title": "Starknet endpoint",
+    "networks": [
+      "Starknet"
+    ],
+    "scope": [
+      "Endpoint",
+      "StarkGate",
+      "Cairo"
+    ],
+    "firm": "Zellic",
+    "date": "2025-09-30",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero Starknet Endpoint V2 - Zellic Audit Report.pdf",
+        "blob": "775e4fca328a6abaeb0d610091db05f6b5b4baf1",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "3d76b69ac91964e760965f4a8e2f00f2670e60e9",
+        "label": "EPv2",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "layerzero-ton-application-zellic-2024-12-13",
+    "protocol": "LayerZero",
+    "title": "TON application",
+    "networks": [
+      "TON"
+    ],
+    "scope": [
+      "TON contracts",
+      "FunC",
+      "Event handling"
+    ],
+    "firm": "Zellic",
+    "date": "2024-12-13",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero TON - Zellic Audit Report.pdf",
+        "blob": "18aaea7075bedd36c6faa0287f86fa0aaf926595",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "a1dee3385752c129e324cd951c21f5f56ebccca0",
+        "label": "Monorepo",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "layerzero-ton-oft-changes-zellic-2025-05-19",
+    "protocol": "LayerZero",
+    "title": "TON OFT changes",
+    "networks": [
+      "TON"
+    ],
+    "scope": [
+      "OFT",
+      "Ethena OFT",
+      "TON contracts"
+    ],
+    "firm": "Zellic",
+    "date": "2025-05-19",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero TON OFT - Zellic Audit Report.pdf",
+        "blob": "632f171c935367f48700932c3ffeedd5d01d00bd",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "note": "The assessment targets a diff file. The code references identify follow-up fixes.",
+    "refs": [
+      {
+        "sha": "76533271",
+        "label": "Fix",
+        "page": 11
+      },
+      {
+        "sha": "bbf1a008",
+        "label": "Fix",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "lido-community-staking-module-ackee-blockchain-2024-10-14",
+    "protocol": "Lido",
+    "title": "Community Staking Module",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Community Staking Module",
+      "LIP-26",
+      "Easy Track"
+    ],
+    "firm": "Ackee Blockchain",
+    "date": "2024-10-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Ackee Blockchain Lido Community Staking Module Report 10-24.pdf",
+        "blob": "777960674e3a7c3f20fe0cd34dd7cd85d7eaa8b9",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "LIP-26",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "347496df916c3b987a7f3fe8b0bd85c9b62ad730",
+        "line": 598
+      }
+    ],
+    "indexLine": 608
+  },
+  {
+    "id": "lido-community-staking-module-update-ackee-blockchain-2025-04-08",
+    "protocol": "Lido",
+    "title": "Community Staking Module update",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Community Staking Module",
+      "LIP-26",
+      "LIP-27",
+      "CS Verifier"
+    ],
+    "firm": "Ackee Blockchain",
+    "date": "2025-04-08",
+    "dateKind": "report",
+    "kind": "Re-audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Ackee Blockchain Lido Community Staking Module Report 04-25.pdf",
+        "blob": "de3c7c84afc3f78251c48ce25e58417d7e8ac254",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "LIP-27",
+    "note": "Lido describes a new review of the revised CS Verifier in an updated report.",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "3469910c0d29a54b37d0c4de3cf527a3e7be2099",
+        "line": 764
+      }
+    ],
+    "indexLine": 770
+  },
+  {
+    "id": "lido-community-staking-module-v2-ackee-blockchain-2025-09-22",
+    "protocol": "Lido",
+    "title": "Community Staking Module v2",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Community Staking Module",
+      "CSM v2"
+    ],
+    "firm": "Ackee Blockchain",
+    "date": "2025-09-22",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Ackee Blockchain Community Staking Module v2 Audit Report 09-2025.pdf",
+        "blob": "c05b2a9133adac0a1d98e3468b9b27967ad89144",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v2",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "0e4b562719cca51070c9cede5e5a8505eca18684",
+        "line": 873
+      }
+    ],
+    "indexLine": 882
+  },
+  {
+    "id": "lido-curated-module-top-up-controls-mixbytes-2026-11-12",
+    "protocol": "Lido",
+    "title": "Curated Module top-up controls",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Curated Module",
+      "CuratedDepositAllocator",
+      "Validator top-ups"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-11-12",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido CMv2 Top-Up Control Security Audit Report 11-2026.pdf",
+        "blob": "178f8a0af3efaa188cfc00c4961accb0c864f103",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/CMv2 Top-Up Control/Lido CMv2 Top-Up Control Security Audit Report.pdf",
+        "blob": "178f8a0af3efaa188cfc00c4961accb0c864f103",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "CM v2",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "7bdcfb631b13d24e8fae3b5ba0e11d4be07b84f9",
+        "line": 1435
+      },
+      {
+        "label": "Diff base",
+        "sha": "31e9f1f4ea410b541293648c7bfb7dbed9b372bb",
+        "line": 1435
+      }
+    ],
+    "indexLine": 1445
+  },
+  {
+    "id": "lido-curatedverifier-mixbytes-2026-11-16",
+    "protocol": "Lido",
+    "title": "CuratedVerifier",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Curated Module",
+      "CuratedVerifier",
+      "Withdrawal proofs"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-11-16",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido CuratedVerifier (CMv2) Security Audit Report 11-2026.pdf",
+        "blob": "eb16a670828ab17232cf8ba9299b3df06d247143",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/CuratedVerifier (CMv2)/Lido CuratedVerifier (CMv2) Security Audit Report.pdf",
+        "blob": "eb16a670828ab17232cf8ba9299b3df06d247143",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "CM v2",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "88456343a59d4cd98d19b75e5fe74ea0fb684595",
+        "line": 1449
+      }
+    ],
+    "indexLine": 1459
+  },
+  {
+    "id": "lido-dual-governance-certora-2025-02",
+    "protocol": "Lido",
+    "title": "Dual Governance",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Dual Governance",
+      "Governance contracts",
+      "Formal verification"
+    ],
+    "firm": "Certora",
+    "date": "2025-02",
+    "dateKind": "report",
+    "kind": "Re-audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Certora Dual Governance Audit Report 02-2025.pdf",
+        "blob": "36171b2a37bf69f1fb2183db614072b43d60156e",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "refs": [
+      {
+        "label": "Initial audit",
+        "sha": "46d667e",
+        "page": 5
+      },
+      {
+        "label": "Protocol index",
+        "sha": "3e0f1ae5740ef8410e928f6cc106e3a5f45a5a75",
+        "line": 654
+      }
+    ],
+    "indexLine": 662
+  },
+  {
+    "id": "lido-dual-governance-openzeppelin-2024-11-19",
+    "protocol": "Lido",
+    "title": "Dual Governance",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Dual Governance",
+      "Governance contracts"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2024-11-19",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "OpenZeppelin Dual Governance Audit Report 11-2024.pdf",
+        "blob": "766654594b8f3c6b2a54b15163bb643e733df405",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "8296824213195dd5421222602cbeb3f5a25017b2",
+        "line": 697
+      }
+    ],
+    "indexLine": 706
+  },
+  {
+    "id": "lido-dual-governance-update-openzeppelin-2025-02-18",
+    "protocol": "Lido",
+    "title": "Dual Governance update",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Dual Governance",
+      "Governance contracts",
+      "Revised governance logic"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2025-02-18",
+    "dateKind": "report",
+    "kind": "Re-audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "OpenZeppelin Dual Governance Re-Audit Report 02-2025.pdf",
+        "blob": "faab9879ef78ab48626f20812d7c33d9043f7afe",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "3e0f1ae5740ef8410e928f6cc106e3a5f45a5a75",
+        "line": 710
+      }
+    ],
+    "indexLine": 719
+  },
+  {
+    "id": "lido-lido-v3-consensys-diligence-2025-08",
+    "protocol": "Lido",
+    "title": "Lido v3",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Lido v3",
+      "Smart contracts"
+    ],
+    "firm": "Consensys Diligence",
+    "date": "2025-08",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Consensys Diligence Lido V3 Security Audit - 11-2025.pdf",
+        "blob": "d009e45c231ca07659548a3e1b977ecaff505755",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v3",
+    "note": "The cover is dated August 2025. Lido lists this audit under December 2025 and references a different code revision.",
+    "refs": [
+      {
+        "label": "Initial audit",
+        "sha": "22cab0f0372015f2d2fce8bede64e98beae28571",
+        "page": 1
+      },
+      {
+        "label": "Fix review",
+        "sha": "88ce9647db982414133e5bab80aac399cb930106",
+        "page": 1
+      },
+      {
+        "label": "Protocol index",
+        "sha": "33f2f59156697aae93cdea2d0984de7be347e3af",
+        "line": 961
+      }
+    ],
+    "indexLine": 970
+  },
+  {
+    "id": "lido-lido-v3-mixbytes-2026-01-15",
+    "protocol": "Lido",
+    "title": "Lido v3",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Lido v3",
+      "Smart contracts"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-01-15",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido V3 Security Audit Report - 12-2025.pdf",
+        "blob": "11f5d7214c1a9b8103fbdd1dfcde45f60d5213eb",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/Lido v3/Lido v3 Security Audit Report.pdf",
+        "blob": "11f5d7214c1a9b8103fbdd1dfcde45f60d5213eb",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v3",
+    "note": "The PDF cover is dated January 2026. Lido groups this report under December 2025.",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "33f2f59156697aae93cdea2d0984de7be347e3af",
+        "line": 937
+      }
+    ],
+    "indexLine": 945
+  },
+  {
+    "id": "lido-oracle-v5-composable-security-2025-04-07",
+    "protocol": "Lido",
+    "title": "Oracle v5",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service"
+    ],
+    "firm": "Composable Security",
+    "date": "2025-04-07",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Composable Security Lido Oracle v5 04-25.pdf",
+        "blob": "b821cc5fbdeab1c5e711812f6b3fb20a4e226fae",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v5",
+    "start": "2025-02-10",
+    "end": "2025-03-10",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "41f3f9671ea7e349e048c3ac47264a118c7983a8",
+        "line": 743
+      }
+    ],
+    "indexLine": 752
+  },
+  {
+    "id": "lido-oracle-v5-mixbytes-2025-04-07",
+    "protocol": "Lido",
+    "title": "Oracle v5",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service"
+    ],
+    "firm": "MixBytes",
+    "date": "2025-04-07",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido Oracle v5 04-25.pdf",
+        "blob": "abc2b18b1e8b0a04fa400fa1c8bb086ebef9f768",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v5",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "41f3f9671ea7e349e048c3ac47264a118c7983a8",
+        "line": 731
+      }
+    ],
+    "indexLine": 739
+  },
+  {
+    "id": "lido-oracle-v6-composable-security-2025-08-21",
+    "protocol": "Lido",
+    "title": "Oracle v6",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service"
+    ],
+    "firm": "Composable Security",
+    "date": "2025-08-21",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Composable Security Lido Oracle V6 Audit Report.pdf",
+        "blob": "e9a75223b8ad9673d7a10b8c40e8dddd7c42c774",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v6",
+    "note": "The cover dates the report before its listed retest ended on August 28. The period here is the initial test.",
+    "start": "2025-06-09",
+    "end": "2025-07-10",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "ec19c76b5511ec48f0cfa51b9f216240e9373471",
+        "line": 851
+      }
+    ],
+    "indexLine": 857
+  },
+  {
+    "id": "lido-oracle-v8-0-5-mixbytes-2026-07-28",
+    "protocol": "Lido",
+    "title": "Oracle v8.0.5",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service",
+      "Accounting Oracle",
+      "Keys API"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-07-28",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido Oracle v8.0.5 Security Audit Report 07-2026.pdf",
+        "blob": "9783c5c7d0c8faa4acd5d5f3a2d3911d0c2c15a6",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/Oracle/Lido Oracle Security Audit Report.pdf",
+        "blob": "9783c5c7d0c8faa4acd5d5f3a2d3911d0c2c15a6",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v8.0.5",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "61231c3d21587a1d1cddf7cb7d3b0a29b1ebfd69",
+        "line": 1228
+      }
+    ],
+    "indexLine": 1238
+  },
+  {
+    "id": "lido-oracle-v8-0-6-mixbytes-2026-08-31",
+    "protocol": "Lido",
+    "title": "Oracle v8.0.6",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service",
+      "Transaction gas limit"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-08-31",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido Oracle v8.0.6 Security Audit Report 08-2026.pdf",
+        "blob": "11bd150a6c620cd08f6fa1f57f4610c7b5552132",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/Oracle v8.0.6/Lido Oracle Security Audit Report.pdf",
+        "blob": "11bd150a6c620cd08f6fa1f57f4610c7b5552132",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v8.0.6",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "57a5f6089dd8ed9602000ef96a8f2b1f19caa704",
+        "line": 1333
+      }
+    ],
+    "indexLine": 1343
+  },
+  {
+    "id": "lido-oracle-v8-1-composable-security-2026-09-09",
+    "protocol": "Lido",
+    "title": "Oracle v8.1",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service",
+      "Execution Delegation Framework",
+      "LIP-37"
+    ],
+    "firm": "Composable Security",
+    "date": "2026-09-09",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Composable Security Lido Oracle V8_1 Audit Report.pdf",
+        "blob": "972c627c914a729c39d59a3eebabba219651fdc2",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v8.1",
+    "start": "2026-08-31",
+    "end": "2026-09-04",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "032c228c767759e67da43e6c40fa81732257879d",
+        "line": 1376
+      }
+    ],
+    "indexLine": 1387
+  },
+  {
+    "id": "lido-oracle-v8-2-0-diff-mixbytes-2026-10-07",
+    "protocol": "Lido",
+    "title": "Oracle v8.2.0 diff",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service",
+      "CSM performance oracle",
+      "Configuration"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-10-07",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido Oracle v8.2.0 Diff Security Audit Report 10-2026.pdf",
+        "blob": "99fe8eeca9cf43ab0d984f0cd82f48d9fd4d7120",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/Oracle v8.2.0 Diff/Lido Oracle v8.2.0 Diff Security Audit Report.pdf",
+        "blob": "99fe8eeca9cf43ab0d984f0cd82f48d9fd4d7120",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v8.2.0",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "fff59c898eebbcc41790b05b03e884d2f5f53fc0",
+        "line": 1405
+      }
+    ],
+    "indexLine": 1415
+  },
+  {
+    "id": "lido-oracle-v8-composable-security-2026-06-24",
+    "protocol": "Lido",
+    "title": "Oracle v8",
+    "networks": [
+      "Ethereum",
+      "Off-chain"
+    ],
+    "scope": [
+      "Lido Oracle",
+      "Off-chain service"
+    ],
+    "firm": "Composable Security",
+    "date": "2026-06-24",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Composable Security Lido Oracle V8 Audit Report.pdf",
+        "blob": "8cd417fd66b06dbfae0862f0a41f3968ba37a7c0",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v8",
+    "start": "2026-03-23",
+    "end": "2026-05-15",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "cdd076793cd371a07e9f95f7843f1e9f36574f18",
+        "line": 1170
+      }
+    ],
+    "indexLine": 1179
+  },
+  {
+    "id": "lido-rmc-easy-track-mixbytes-2025-05-13",
+    "protocol": "Lido",
+    "title": "RMC Easy Track",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Easy Track",
+      "RMC"
+    ],
+    "firm": "MixBytes",
+    "date": "2025-05-13",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Lido RMC EasyTrack Security Audit Report 05-2025.pdf",
+        "blob": "74dd8282e64abe5beccc5b2d112a8fa36956eca7",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/Easy Track (2)/Lido EasyTrack Security Audit Report.pdf",
+        "blob": "74dd8282e64abe5beccc5b2d112a8fa36956eca7",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "note": "The protocol and auditor list identical PDF bytes under different filenames.",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "96606b69371268e5e3db3175bd1004d55c033a31",
+        "line": 784
+      }
+    ],
+    "indexLine": 788
+  },
+  {
+    "id": "lido-staking-router-chainsecurity-2023-02-03",
+    "protocol": "Lido",
+    "title": "Staking Router",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Staking Router",
+      "Smart contracts"
+    ],
+    "firm": "ChainSecurity",
+    "date": "2023-02-03",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "ChainSecurity Lido Staking Router audit report 02-23.pdf",
+        "blob": "9227deba8697969b5c321d2128fec7de9f3d9043",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "d820fddb0b298088db2a4d76fbc6007fdada908d",
+        "line": 321
+      }
+    ],
+    "indexLine": 329
+  },
+  {
+    "id": "lido-staking-router-v2-ackee-blockchain-2024-10-14",
+    "protocol": "Lido",
+    "title": "Staking Router v2",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Staking Router",
+      "LIP-25"
+    ],
+    "firm": "Ackee Blockchain",
+    "date": "2024-10-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Ackee Blockchain Lido Staking Router v2 Report 10-24.pdf",
+        "blob": "ba97bc1873fb0bf5ef86d06ecafc74596bb92867",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v2",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "1ffbb7e49e112fcac678f59bf63ba57a7e522874",
+        "line": 584
+      }
+    ],
+    "indexLine": 594
+  },
+  {
+    "id": "lido-staking-router-v3-statemind-2026-07-01",
+    "protocol": "Lido",
+    "title": "Staking Router v3",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Staking Router",
+      "LIP-35"
+    ],
+    "firm": "Statemind",
+    "date": "2026-07-01",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "Statemind Staking Router v3 Audit Report 07-2026.pdf",
+        "blob": "2db59dd322aec14f408b81d87fba1d4a61e11045",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v3",
+    "start": "2026-03-17",
+    "end": "2026-07-01",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "af095e48bbc1c3841c2c9936219c8461af01056b",
+        "line": 1265
+      }
+    ],
+    "indexLine": 1275
+  },
+  {
+    "id": "lido-staking-router-v3-upgrade-vote-mixbytes-2026-07-09",
+    "protocol": "Lido",
+    "title": "Staking Router v3 upgrade vote",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Staking Router",
+      "Voting contracts",
+      "LIP-35"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-07-09",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "lido",
+        "path": "MixBytes Staking Router v3 Upgrade Audit Report 07-2026.pdf",
+        "blob": "e6bcb5f7a4ddb7013143c48080c8b7ed1f3d9324",
+        "revision": "ccc76b3efca5b5d0dc964ae306fe5c94903e4148",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "mix",
+        "path": "Lido/SRv3 CMv2 Voting script/Lido SRv3 CMv2 Voting script Security Audit Report.pdf",
+        "blob": "e6bcb5f7a4ddb7013143c48080c8b7ed1f3d9324",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and Lido’s Ethereum index. The protocol index supplies the linked code reference.",
+    "version": "v3",
+    "refs": [
+      {
+        "label": "Protocol index",
+        "sha": "4c889ca95f66a8d57fb8d1eb2b83d251e51f8718",
+        "line": 1279
+      }
+    ],
+    "indexLine": 1289
+  },
+  {
+    "id": "mantle-bridge-and-token-contracts-zellic-2023-07-11",
+    "protocol": "Mantle",
+    "title": "Bridge and token contracts",
+    "networks": [
+      "Mantle",
+      "EVM"
+    ],
+    "scope": [
+      "L1MantleToken.sol",
+      "L1StandardBridge.sol",
+      "Token contracts"
+    ],
+    "firm": "Zellic",
+    "date": "2023-07-11",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Mantle - Zellic Audit Report.pdf",
+        "blob": "9f1ccb863782b3f00deb947ab7c1c457b5f3ee65",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "d627d242fe19f50f344f1ff4b27532d1757303a6",
+        "label": "Mantle",
+        "page": 8
+      },
+      {
+        "sha": "b2016dfb932d85b8b33a9294e8280aa04ca46975",
+        "label": "Token contracts",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "mev-x-homelander-mixbytes-2026-05-12",
+    "protocol": "MEV-X",
+    "title": "Homelander",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Homelander",
+      "Uniswap v4",
+      "Constants.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-05-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "MEV-X/Homelander/MEV-X Homelander Security Audit Report.pdf",
+        "blob": "79246658bbdf7643eff4a14731e0047e8806bb4a",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2026-04-20",
+    "end": "2026-05-12",
+    "refs": [
+      {
+        "sha": "3871d01a62a64aaf5ece68be29bde4044b56abdd",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "c73c2342a87c1b53e97c902d18c39610a5ddc2cf",
+        "label": "Follow-up",
+        "page": 6
+      }
+    ],
+    "indexLine": 44
+  },
+  {
+    "id": "mev-x-homelander-singleton-hooks-mixbytes-2026-12-18",
+    "protocol": "MEV-X",
+    "title": "Homelander singleton hooks",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Homelander",
+      "Uniswap v4",
+      "HomelanderUniV4SingletonHook.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-12-18",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "MEV-X/Homelander Singleton Hooks/MEV-X Homelander Singleton Hooks Security Audit Report.pdf",
+        "blob": "f85552b2db838e190a3ca031108e6f1476d27dd0",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2026-11-20",
+    "end": "2026-12-18",
+    "refs": [
+      {
+        "sha": "1a566a116dc31762cc77145ca85a692ffff05e65",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "38bf5716afdefe0924e871d429a7cf9862de0c9a",
+        "label": "Re-audit",
+        "page": 6
+      },
+      {
+        "sha": "96919f64bdc9c671ab77c200637df33600c12853",
+        "label": "Second re-audit",
+        "page": 5
+      }
+    ],
+    "indexLine": 7
+  },
+  {
+    "id": "morpho-adaptive-curve-irm-and-vaults-blackthorn-2025-11-27",
+    "protocol": "Morpho",
+    "title": "Adaptive curve IRM and vaults",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Interest rate model",
+      "AdaptiveCurveIrmLib.sol",
+      "Vaults"
+    ],
+    "firm": "Blackthorn",
+    "date": "2025-11-27",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "morpho",
+        "path": "audits/2025-11-24-adaptive-curve-irm-lib-blackthorn.pdf",
+        "blob": "df9fa5bb40b377adc6f62eac57c10d4c1e30107a",
+        "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "vaults",
+        "path": "audits/2025-12-04-market-v1-adapter-v2-blackthorn.pdf",
+        "blob": "df9fa5bb40b377adc6f62eac57c10d4c1e30107a",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "start": "2025-11-24",
+    "end": "2025-11-27",
+    "refs": [
+      {
+        "sha": "2bce6da3ebe910ceeec963781aa3f4b4322c296e",
+        "label": "Blue IRM",
+        "page": 2
+      },
+      {
+        "sha": "169044ef3066931b98a7ff32deca29ed30ecae67",
+        "label": "Vaults",
+        "page": 2
+      },
+      {
+        "sha": "425f6b1fb3a1d25083a9515348bd5e7bd3ab9017",
+        "label": "Vaults final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "morpho-blue-and-interest-rate-model-openzeppelin-2023-10-13",
+    "protocol": "Morpho",
+    "title": "Blue and interest rate model",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Blue",
+      "Morpho.sol",
+      "Interfaces",
+      "Interest rate model"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2023-10-13",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "morpho",
+        "path": "audits/2023-10-13-morpho-blue-and-speed-jump-irm-open-zeppelin.pdf",
+        "blob": "ba2dda9da7e745d288ec6b912be501c363eebc7b",
+        "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Blue",
+    "refs": [
+      {
+        "sha": "bdcf70a",
+        "label": "Blue",
+        "page": 4
+      },
+      {
+        "sha": "bdf8ee0",
+        "label": "IRM",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "morpho-blue-lending-markets-cantina-2024-04-22",
+    "protocol": "Morpho",
+    "title": "Blue lending markets",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Blue",
+      "Lending markets"
+    ],
+    "firm": "Cantina",
+    "date": "2024-04-22",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "morpho",
+        "path": "audits/2023-11-13-morpho-blue-cantina-managed-review.pdf",
+        "blob": "eb82adcdbd613406f2b6231f5c705539cc7d1d0b",
+        "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Blue",
+    "note": "The report shows a shortened code reference with an ellipsis. No continuous commit ID was transcribed.",
+    "refs": []
+  },
+  {
+    "id": "morpho-blue-public-allocator-blackthorn-2026-08-02",
+    "protocol": "Morpho",
+    "title": "Blue public allocator",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Blue public allocator"
+    ],
+    "firm": "Blackthorn",
+    "date": "2026-08-02",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2026-08-13-blue-public-allocator-blackthorn.pdf",
+        "blob": "9c3a0f1cf252bde375e609eb6d0802751de6330a",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "start": "2026-07-30",
+    "end": "2026-08-02",
+    "refs": [
+      {
+        "sha": "10f169717ae652e346d06f6ce1851578b905579e",
+        "label": "Audited",
+        "page": 2
+      },
+      {
+        "sha": "2b139002feaf4631f1c63d880380ca2278df7aec",
+        "label": "Final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "morpho-blue-public-allocator-spearbit-2026-08-19",
+    "protocol": "Morpho",
+    "title": "Blue public allocator",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Blue public allocator"
+    ],
+    "firm": "Spearbit",
+    "date": "2026-08-19",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2026-08-13-blue-public-allocator-spearbit.pdf",
+        "blob": "7965fdfe90f897655f00067d94edcec875c62fca",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "refs": [
+      {
+        "sha": "10f16971",
+        "label": "Audited",
+        "page": 4
+      },
+      {
+        "sha": "2b139002",
+        "label": "Fix review",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "morpho-fee-wrapper-spearbit-2026-08-11",
+    "protocol": "Morpho",
+    "title": "Fee wrapper",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "FeeWrapper"
+    ],
+    "firm": "Spearbit",
+    "date": "2026-08-11",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2025-12-04-fee-wrapper-spearbit.pdf",
+        "blob": "33e1875f06dde7b44ac28fde65ea98e0606ce0d5",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "refs": [
+      {
+        "sha": "425f6b1f",
+        "label": "Vaults",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "morpho-pre-liquidation-abdk-consulting-2024-11-01",
+    "protocol": "Morpho",
+    "title": "Pre-liquidation",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Lending",
+      "Pre-liquidation"
+    ],
+    "firm": "ABDK Consulting",
+    "date": "2024-11-01",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "morpho",
+        "path": "audits/2024-11-01-pre-liquidation-ABDK-consulting.pdf",
+        "blob": "aac1be085f9de79f02eca304c6bb64faf7aec351",
+        "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and protocol audit directory",
+    "version": "Blue",
+    "refs": []
+  },
+  {
+    "id": "morpho-pre-liquidation-spearbit-2024-10-29",
+    "protocol": "Morpho",
+    "title": "Pre-liquidation",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Lending",
+      "Pre-liquidation"
+    ],
+    "firm": "Spearbit",
+    "date": "2024-10-29",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "morpho",
+        "path": "audits/2024-10-29-pre-liquidation-spearbit.pdf",
+        "blob": "7a9015cf2a7e6d8003d65d2d37fcee012bd4188a",
+        "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Blue",
+    "refs": [
+      {
+        "sha": "0ede4af7",
+        "label": "Pre-liquidation",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "morpho-vault-and-adapters-certora-2025-12",
+    "protocol": "Morpho",
+    "title": "Vault and adapters",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Interest rate model",
+      "Adapter registries",
+      "PR 789",
+      "PR 139",
+      "PR 9"
+    ],
+    "firm": "Certora",
+    "date": "2025-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "morpho",
+        "path": "audits/2025-11-24-market-v1-adapter-v2-certora.pdf",
+        "blob": "dd447d22af1c0bb7f8ca4695ae9eba627475d57f",
+        "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "vaults",
+        "path": "audits/2025-12-04-market-v1-adapter-v2-certora.pdf",
+        "blob": "dd447d22af1c0bb7f8ca4695ae9eba627475d57f",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "refs": [
+      {
+        "sha": "425f6b1",
+        "label": "Vaults",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "morpho-vault-gates-blackthorn-2026-06-11",
+    "protocol": "Morpho",
+    "title": "Vault gates",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Gates",
+      "Allowlist"
+    ],
+    "firm": "Blackthorn",
+    "date": "2026-06-11",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2026-07-08-gates-blackthorn.pdf",
+        "blob": "0a608a5387b07b26198a2cb886bbbec205cb176b",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "start": "2026-06-10",
+    "end": "2026-06-11",
+    "refs": [
+      {
+        "sha": "ffa22a60ce14fbd394cb2d9489854a2aade6d5bc",
+        "label": "Audited",
+        "page": 2
+      },
+      {
+        "sha": "549b113106e505b83952c7b296622534338d5f92",
+        "label": "Final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "morpho-vault-v1-adapter-for-erc-4626-spearbit-2026-09-21",
+    "protocol": "Morpho",
+    "title": "Vault v1 adapter for ERC-4626",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "MorphoVaultV1Adapter",
+      "ERC-4626"
+    ],
+    "firm": "Spearbit",
+    "date": "2026-09-21",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2025-12-04-vault-v1-adapter-arbitrary-erc4626-spearbit.pdf",
+        "blob": "41885f1c40a5429136609b30eaed5de1a025c12c",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "refs": [
+      {
+        "sha": "425f6b1f",
+        "label": "Vaults",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "morpho-vaults-and-blue-irm-cantina-2025-12-15",
+    "protocol": "Morpho",
+    "title": "Vaults and Blue IRM",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Interest rate model",
+      "Vaults",
+      "PR 789"
+    ],
+    "firm": "Cantina",
+    "date": "2025-12-15",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "morpho",
+        "path": "audits/2025-11-24-adaptive-curve-irm-lib-spearbit.pdf",
+        "blob": "71f32578d2abf2400d4204ec165c97ac64b1cba6",
+        "revision": "019087435a57416792e0d6f074f65ca01c394a90",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "vaults",
+        "path": "audits/2025-12-04-market-v1-adapter-v2-spearbit.pdf",
+        "blob": "71f32578d2abf2400d4204ec165c97ac64b1cba6",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "note": "The report cover identifies a Cantina managed review. Its repository filename refers to Spearbit.",
+    "refs": [
+      {
+        "sha": "2bce6da3",
+        "label": "Blue IRM",
+        "page": 4
+      },
+      {
+        "sha": "169044ef",
+        "label": "Vaults",
+        "page": 4
+      },
+      {
+        "sha": "425f6b1f",
+        "label": "Fix review",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "morpho-vaults-v2-blackthorn-2025-08-20",
+    "protocol": "Morpho",
+    "title": "Vaults v2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Smart contracts"
+    ],
+    "firm": "Blackthorn",
+    "date": "2025-08-20",
+    "dateKind": "completion",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2025-09-15-blackthorn.pdf",
+        "blob": "284b970ce616873c1af65b0ca1a88d18dd06ca1f",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "start": "2025-08-13",
+    "end": "2025-08-20",
+    "refs": [
+      {
+        "sha": "ce661d820fb29307981f75eb42393db1c6e42758",
+        "label": "Audited",
+        "page": 2
+      },
+      {
+        "sha": "6f2af6602e05d9e123a87c1067712a4566608044",
+        "label": "Final",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "morpho-vaults-v2-contracts-chainsecurity-2025-09-16",
+    "protocol": "Morpho",
+    "title": "Vaults v2 contracts",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Smart contracts"
+    ],
+    "firm": "ChainSecurity",
+    "date": "2025-09-16",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2025-09-15-chainsecurity.pdf",
+        "blob": "47c495d2b9a066502a41548e683c7a27b923189e",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "refs": [
+      {
+        "sha": "77aa7c5baa823697ed7a35fa0df2fd0f3617be00",
+        "label": "Initial",
+        "page": 5
+      },
+      {
+        "sha": "6431b81a9beda1e80b1091cccc1704ad9b178327",
+        "label": "Update",
+        "page": 5
+      },
+      {
+        "sha": "edf4606b67e27b3da2f812405edb84750da94ebf",
+        "label": "Update",
+        "page": 5
+      },
+      {
+        "sha": "ce661d820fb29307981f75eb42393db1c6e42758",
+        "label": "Update",
+        "page": 5
+      },
+      {
+        "sha": "275c2f9cbe6d79e8e4712497dc3cb51cc70f786f",
+        "label": "Update",
+        "page": 5
+      },
+      {
+        "sha": "6f2af6602e05d9e123a87c1067712a4566608044",
+        "label": "Update",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "morpho-vaults-v2-fix-review-spearbit-2025-12-06",
+    "protocol": "Morpho",
+    "title": "Vaults v2 fix review",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Source changes",
+      "Fix review"
+    ],
+    "firm": "Spearbit",
+    "date": "2025-12-06",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2025-09-15-spearbit.pdf",
+        "blob": "ad228d8343676c68b9821666d912fd7eb6047025",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "note": "The review covers selected source changes between checkpoints.",
+    "refs": [
+      {
+        "sha": "4bba946b",
+        "label": "First base",
+        "page": 4
+      },
+      {
+        "sha": "ce661d82",
+        "label": "First target",
+        "page": 4
+      },
+      {
+        "sha": "2ed9336b",
+        "label": "Second target",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "morpho-vaults-v2-spearbit-2025-10-13",
+    "protocol": "Morpho",
+    "title": "Vaults v2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Yield"
+    ],
+    "firm": "Spearbit",
+    "date": "2025-10-13",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2025-05-19-spearbit.pdf",
+        "blob": "615506e325c09221c4d06b20577da0dd778c3ac6",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "refs": [
+      {
+        "sha": "77aa7c5b",
+        "label": "Vaults",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "morpho-vaults-v2-zellic-2025-05-29",
+    "protocol": "Morpho",
+    "title": "Vaults v2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "Smart contracts"
+    ],
+    "firm": "Zellic",
+    "date": "2025-05-29",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "vaults",
+        "path": "audits/2025-07-15-zellic.pdf",
+        "blob": "b80eecba8353a6516810b41b5bd044e43700f68c",
+        "revision": "dabb6ed26ba0f9d51e72f7fd8ddf683e3aae3a1e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "Vaults v2",
+    "refs": [
+      {
+        "sha": "77aa7c5baa823697ed7a35fa0df2fd0f3617be00",
+        "label": "Vaults",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "ondo-finance-global-markets-zellic-2025-12-29",
+    "protocol": "Ondo Finance",
+    "title": "Global Markets",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "ondo-gm",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2025-12-29",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Ondo Global Markets - Zellic Audit Report.pdf",
+        "blob": "5c56b5a848843b79e1ea5fef012e91c20a6b6e35",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "77fb5bdd0d192c3e0849ed331d9c2228b5eaa202",
+        "label": "Global Markets",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "optimism-bedrock-and-execution-engine-trail-of-bits-2022-11-10",
+    "protocol": "Optimism",
+    "title": "Bedrock and execution engine",
+    "networks": [
+      "Ethereum",
+      "Optimism"
+    ],
+    "scope": [
+      "Bedrock",
+      "op-node",
+      "op-e2e",
+      "op-geth"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2022-11-10",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2022-11-optimism-securityreview.pdf",
+        "blob": "e99d3d4183b5b0883dfa54955c4e755dd96345d6",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "b31d35b67755479645dd150e7cc8c6710f0b4a56",
+        "label": "Optimism",
+        "page": 9
+      },
+      {
+        "sha": "a68e5aa189e14fde92cec03c1abd98cc7f0db263",
+        "label": "op-geth",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "osmosis-authentication-abstraction-zellic-2023-10-12",
+    "protocol": "Osmosis",
+    "title": "Authentication abstraction",
+    "networks": [
+      "Cosmos"
+    ],
+    "scope": [
+      "Authenticator",
+      "Osmosis modules"
+    ],
+    "firm": "Zellic",
+    "date": "2023-10-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Osmosis Authentication Abstraction - Zellic Audit Report.pdf",
+        "blob": "13c004d5b5a8b8d1614547454d6f8b7013da5f29",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "2450d515165c0c865a9ff1314a0076dbb4fab083",
+        "label": "Osmosis",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "pancakeswap-aptos-modules-zellic-2022-11-17",
+    "protocol": "PancakeSwap",
+    "title": "Aptos modules",
+    "networks": [
+      "Aptos"
+    ],
+    "scope": [
+      "Move",
+      "smart_chef.move",
+      "math.move"
+    ],
+    "firm": "Zellic",
+    "date": "2022-11-17",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "PancakeSwap Aptos - Zellic Audit Report.pdf",
+        "blob": "58d568badd78af4500e4e358fce62d90cfa26bac",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "889c0eba94e012a0b627470c349df3ee38d6300c",
+        "label": "Aptos contracts",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "pyth-cosmwasm-contracts-zellic-2023-03-14",
+    "protocol": "Pyth",
+    "title": "CosmWasm contracts",
+    "networks": [
+      "Cosmos"
+    ],
+    "scope": [
+      "CosmWasm",
+      "Cross-chain contracts"
+    ],
+    "firm": "Zellic",
+    "date": "2023-03-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Pyth Network CosmWasm - Zellic Audit Report.pdf",
+        "blob": "af3d82d218b14e0bbb9770be2aa6069dddc5a7ca",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "6f700d17f0510460c3debb950c491524470a9a29",
+        "label": "Pyth cross-chain",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "pyth-entropy-trail-of-bits-2024-01-18",
+    "protocol": "Pyth",
+    "title": "Entropy",
+    "networks": [
+      "Ethereum"
+    ],
+    "scope": [
+      "Entropy",
+      "Executor",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2024-01-18",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2024-01-pyth-entropy-securityreview.pdf",
+        "blob": "c3d4caf116584dd99e38f75ef1c172daf0f533e9",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "c592fd36cab3145e007df56280f4a94f0cb9fa62",
+        "label": "Pyth cross-chain",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "pyth-governance-program-zellic-2022-05-16",
+    "protocol": "Pyth",
+    "title": "Governance program",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Governance",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2022-05-16",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Pyth Governance - Zellic Audit Report.pdf",
+        "blob": "0424afe7b5ba3174436108e5a6e85de9e0500622",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "750a2e91bd64bb4132427413b337ce1023bb755c",
+        "label": "Governance",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "pyth-lazer-for-evm-zellic-2025-02-12",
+    "protocol": "Pyth",
+    "title": "Lazer for EVM",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Lazer",
+      "PythLazer.sol",
+      "PythLazerLib.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2025-02-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Pyth Lazer EVM - Zellic Audit Report.pdf",
+        "blob": "970682c9448b6ffc25fd7379433a3b00314f764d",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "c6a2eb91c7ed50de8553f6a64c766ff1d2e58b5a",
+        "label": "Pyth cross-chain",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "pyth-lazer-for-solana-zellic-2025-01-17",
+    "protocol": "Pyth",
+    "title": "Lazer for Solana",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Lazer",
+      "lib.rs",
+      "signature.rs",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2025-01-17",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Pyth Lazer Solana - Zellic Audit Report.pdf",
+        "blob": "b968024fc38c71c2cd037c88fe5d5993bf69898e",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "2faddf96bc22e1aedc1f72f929cb1a64b520db6a",
+        "label": "Pyth monorepo",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "pyth-pyth-pro-on-stellar-zellic-2026-08-04",
+    "protocol": "Pyth",
+    "title": "Pyth Pro on Stellar",
+    "networks": [
+      "Stellar"
+    ],
+    "scope": [
+      "Lazer",
+      "Stellar contracts",
+      "Wormhole"
+    ],
+    "firm": "Zellic",
+    "date": "2026-08-04",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Pyth Pro Stellar Contracts - Zellic Audit Report.pdf",
+        "blob": "c2159444cf9b97cab9abf2574eae0ee1537f0fbb",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "6220483f02238a4e5b4af5f847727854f2cd121e",
+        "label": "Pyth Lazer",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "pyth-pyth-to-wormhole-zellic-2022-04-27",
+    "protocol": "Pyth",
+    "title": "Pyth to Wormhole",
+    "networks": [
+      "Solana",
+      "Terra"
+    ],
+    "scope": [
+      "Wormhole",
+      "Solana program",
+      "Terra contracts"
+    ],
+    "firm": "Zellic",
+    "date": "2022-04-27",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Pyth2Wormhole - Zellic Audit Report.pdf",
+        "blob": "68ecac96952581bcc3e974f452e7d26bfb8c5d05",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "b41708e8631c1c1f3d0173a8fe717029a93337d0",
+        "label": "Pyth to Wormhole",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "reserve-solana-dtfs-trail-of-bits-2025-04-15",
+    "protocol": "Reserve",
+    "title": "Solana DTFs",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "DTFs",
+      "Rust",
+      "Anchor"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2025-04-15",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2025-04-reserve-solana-dtfs-securityreview.pdf",
+        "blob": "739378da8cd3de1226ce3624e0e4dcb2f368afc6",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "f4273c898cbb752f21108438d04d27f56f73075c",
+        "label": "Solana DTFs",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "resolv-proof-of-reserves-oracles-mixbytes-2024-12-26",
+    "protocol": "Resolv",
+    "title": "Proof of reserves oracles",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Proof of reserves",
+      "Oracles"
+    ],
+    "firm": "MixBytes",
+    "date": "2024-12-26",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Resolv/PoR Oracles/Resolv PoR Oracles Security Audit Report.pdf",
+        "blob": "b087898238a67d9bcd6dae53f066697a5f1aba8b",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "refs": [
+      {
+        "sha": "f4a09fa74498b19708b056af6adc070e1272b59b",
+        "label": "Initial",
+        "page": 8
+      },
+      {
+        "sha": "77d8ed1d04e01c1f756470fe1cf2069a7667c2f3",
+        "label": "Re-audit",
+        "page": 8
+      }
+    ],
+    "indexLine": 122
+  },
+  {
+    "id": "resolv-staking-contracts-mixbytes-2026-12-02",
+    "protocol": "Resolv",
+    "title": "Staking contracts",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Staking",
+      "ResolvStakingSilo.sol",
+      "ResolvStaking.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-12-02",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Resolv/Staking/Resolv Staking Security Audit Report.pdf",
+        "blob": "b610f2e962cec6d97a23fd873f374cf4918107ed",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2025-04-08",
+    "end": "2026-12-02",
+    "refs": [
+      {
+        "sha": "771e82ae7e487d1740a85d80ce96a6f764471419",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "8eac98d46a46f25303d4832f605e270081bc8322",
+        "label": "Re-audit",
+        "page": 6
+      },
+      {
+        "sha": "b5697a1020c8877a5d2d86ebd55edc7bc04913b7",
+        "label": "Later review",
+        "page": 6
+      }
+    ],
+    "indexLine": 9
+  },
+  {
+    "id": "resolv-stusr-mixbytes-2024-06-14",
+    "protocol": "Resolv",
+    "title": "stUSR",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Staking",
+      "stUSR"
+    ],
+    "firm": "MixBytes",
+    "date": "2024-06-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Resolv/stUSR/Resolv Security Audit Report.pdf",
+        "blob": "abcadc1089142177e44ebd53c70828bdf3e4d8f7",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "refs": [
+      {
+        "sha": "a36e73c4be0b5f233de6bfc8d2c276136bf67573",
+        "label": "Initial",
+        "page": 8
+      },
+      {
+        "sha": "a1575cdc00cf04cc1f4344f5db268670c093dc2b",
+        "label": "Re-audit",
+        "page": 8
+      }
+    ],
+    "indexLine": 149
+  },
+  {
+    "id": "resolv-vault-street-mixbytes-2026-08-31",
+    "protocol": "Resolv",
+    "title": "Vault Street",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Vaults",
+      "AddressesWhitelist.sol",
+      "ExternalRequestsManager.sol"
+    ],
+    "firm": "MixBytes",
+    "date": "2026-08-31",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "mix",
+        "path": "Resolv/Vault Street/Resolv Vault Street Security Audit Report.pdf",
+        "blob": "973f9698286c9a1f5220e6cd6cd2f49e4823e957",
+        "revision": "cb5f9468d7f8ab374dd69eb0d8aa41909d8268d7",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover, scope and version log. Date cross-checked with MixBytes index.",
+    "start": "2026-05-21",
+    "end": "2026-08-31",
+    "refs": [
+      {
+        "sha": "5cf7b0b8890c9015ba980f86635e5a4e3a10576f",
+        "label": "Initial",
+        "page": 6
+      },
+      {
+        "sha": "a7f20d7cb8bc8ea7668114539dcba25813e21da9",
+        "label": "Re-audit",
+        "page": 6
+      },
+      {
+        "sha": "7b84a60f4fc44e2926172a7eae4ca20c0c5d11f1",
+        "label": "Scope extension",
+        "page": 6
+      }
+    ],
+    "indexLine": 27
+  },
+  {
+    "id": "scroll-messenger-and-bridge-contracts-zellic-2023-05-26",
+    "protocol": "Scroll",
+    "title": "Messenger and bridge contracts",
+    "networks": [
+      "Scroll",
+      "EVM"
+    ],
+    "scope": [
+      "Scroll contracts",
+      "External.sol",
+      "L1ScrollMessenger.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2023-05-26",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Scroll - 05.26.23 Zellic Audit Report.pdf",
+        "blob": "04e326d16a93478a92678d08b6ec1f594571335d",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "cb6a609366e5f6b808dfd9bba01a1c7c6e07f6fa",
+        "label": "Scroll",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "scroll-scroll-contracts-zellic-2023-09-07",
+    "protocol": "Scroll",
+    "title": "Scroll contracts",
+    "networks": [
+      "Scroll",
+      "EVM"
+    ],
+    "scope": [
+      "Scroll contracts",
+      "Solidity"
+    ],
+    "firm": "Zellic",
+    "date": "2023-09-07",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Scroll - 09.27.23 Zellic Audit Report.pdf",
+        "blob": "1aee0fcf89e536d50260efee1b6947542554622d",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "2323dd0daa117bc9ce1f0e4a1c1c3bba4d661947",
+        "label": "Scroll",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "scroll-tvl-to-ethereum-trail-of-bits-2026-11-24",
+    "protocol": "Scroll",
+    "title": "TVL to Ethereum",
+    "networks": [
+      "EVM",
+      "Ethereum"
+    ],
+    "scope": [
+      "Migration",
+      "Scroll contracts",
+      "USX contracts",
+      "Solidity"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-11-24",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-11-scrollfoundation-tvltoethereum-securityreview.pdf",
+        "blob": "d334de08cf0c6f0d60dd4f3e0a56b8cd396fb312",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "63ca65370ad78581dd6bf1c57981dea61b0bd3b8",
+        "label": "Scroll contracts",
+        "page": 8
+      },
+      {
+        "sha": "a024cad2bda20652b813c1febeb8ced0d2091647",
+        "label": "USX contracts",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "solana-bpf-stake-program-zellic-2025-03-12",
+    "protocol": "Solana",
+    "title": "BPF stake program",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Staking",
+      "entrypoint.rs",
+      "processor.rs"
+    ],
+    "firm": "Zellic",
+    "date": "2025-03-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Anza BPF Stake Program - Zellic Audit Report.pdf",
+        "blob": "70caa14a3cba2ff54148e1442a935b01c32eb185",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "5ec49ccb08c3e588940a2038c99efc7acf563b4a",
+        "label": "Stake",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "solana-p-token-patch-zellic-2025-10-13",
+    "protocol": "Solana",
+    "title": "p-token patch",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Token program",
+      "instruction.rs",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2025-10-13",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Anza P Token - Zellic Audit Report.pdf",
+        "blob": "9e4e1dbbed14d17fc83be22097097420d995699c",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "ae4630eade05ee3176acb814e72ec1bb2d9a356e",
+        "label": "Token",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "solana-spl-token-wrap-zellic-2025-05-16",
+    "protocol": "Solana",
+    "title": "SPL token wrap",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Token wrap",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2025-05-16",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Anza Token Wrap -Zellic Audit Report.pdf",
+        "blob": "3995f466350a1f7b09544e9d03cd39e1d06936ae",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "note": "The PDF identifies a Solana program. The publisher’s index labels the network EVM.",
+    "refs": [
+      {
+        "sha": "75c5529d5a191f12bd58b6b92ca0104ce3464763",
+        "label": "Token wrap",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "solana-token-2022-changes-zellic-2026-09-24",
+    "protocol": "Solana",
+    "title": "Token-2022 changes",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Token-2022",
+      "Scaled UI Amount",
+      "PR 1340",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2026-09-24",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Anza Token 2022 Changes - Zellic Audit Report.pdf",
+        "blob": "908f965b5b915f98ec753e54e47ae3d61cb66246",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "d6e57def6a06154c4edb6cb8f3ab27494b89d6d8",
+        "label": "Token-2022",
+        "page": 9
+      },
+      {
+        "sha": "e983a9678e5b72546ef2a16e77523d19d57cb277",
+        "label": "Token-2022",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "solana-token-2022-program-trail-of-bits-2022-10-25",
+    "protocol": "Solana",
+    "title": "Token-2022 program",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Token-2022",
+      "Rust"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2022-10-25",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2023-02-solana-token-2022-program-securityreview.pdf",
+        "blob": "9ef73538b57aabd7971ff96fb559fa7af3d72ef9",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "50abadd819df2e406567d6eca31c213264c1c7cd",
+        "label": "Token program",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "springsui-liquid-staking-zellic-2024-11-14",
+    "protocol": "SpringSui",
+    "title": "Liquid staking",
+    "networks": [
+      "Sui"
+    ],
+    "scope": [
+      "Liquid staking",
+      "Move"
+    ],
+    "firm": "Zellic",
+    "date": "2024-11-14",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "SpringSui - Zellic Audit Report.pdf",
+        "blob": "823b188f25c74b71b227b6f8c30734666f67a27f",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "a229e156cf6a7dbd2c221dd2475fb1f66bff231f",
+        "label": "Liquid staking",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "stake-link-polygon-staking-zellic-2025-07-02",
+    "protocol": "stake.link",
+    "title": "Polygon staking",
+    "networks": [
+      "Polygon",
+      "EVM"
+    ],
+    "scope": [
+      "PolygonFundFlowController.sol",
+      "PolygonVault.sol",
+      "LSTRewardsSplitter.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2025-07-02",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Polygon Staking - Zellic Audit Report.pdf",
+        "blob": "47ad42541a23aff92fec58767fe7292509484c3c",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "00b568399854dba200a54cb16b0c337ddc6078f0",
+        "label": "Contracts",
+        "page": 9
+      },
+      {
+        "sha": "4c35b081f887c9a42c54408ab08b506ea3dc633e",
+        "label": "Contracts",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "stargate-stargate-contracts-zellic-2022-03-06",
+    "protocol": "Stargate",
+    "title": "Stargate contracts",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Stargate",
+      "Cross-chain transfers"
+    ],
+    "firm": "Zellic",
+    "date": "2022-03-06",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "LayerZero Stargate - Zellic Audit Report.pdf",
+        "blob": "0deb9e3a95599ed153da5a8fc5d01ac922c1edab",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "095bd19195aacbcbdabc606e95b85f4695d3d614",
+        "label": "Stargate",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "sushiswap-route-processor-3-zellic-2023-04-18",
+    "protocol": "SushiSwap",
+    "title": "Route Processor 3",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "RouteProcessor3",
+      "Solidity"
+    ],
+    "firm": "Zellic",
+    "date": "2023-04-18",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "SushiSwap RouteProcessor3 - Zellic Audit Report.pdf",
+        "blob": "84829a2f1ae889edf4ff963b1bd0bb100f8033ca",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v3",
+    "refs": [
+      {
+        "sha": "38e553974e4d35ec85a3aceaaa4a353f053e64df",
+        "label": "SushiSwap",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "sushiswap-sushixswap-v2-zellic-2023-08-22",
+    "protocol": "SushiSwap",
+    "title": "SushiXSwap v2",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "SushiXSwapV2",
+      "AxelarAdapter",
+      "SquidAdapter"
+    ],
+    "firm": "Zellic",
+    "date": "2023-08-22",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "SushiXSwap V2 - Zellic Audit Report.pdf",
+        "blob": "989d3443c6202cb203dd78ef462f5bb9c023a761",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "version": "v2",
+    "refs": [
+      {
+        "sha": "6dc20ccc6d03bfed13facff9e7f8692c4e4909bb",
+        "label": "SushiXSwap",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "symbiotic-core-contracts-zellic-2024-07-30",
+    "protocol": "Symbiotic",
+    "title": "Core contracts",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "DelegatorFactory.sol",
+      "NetworkRegistry.sol",
+      "OperatorRegistry.sol",
+      "SlasherFactory.sol"
+    ],
+    "firm": "Zellic",
+    "date": "2024-07-30",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Symbiotic - Zellic Audit Report.pdf",
+        "blob": "72b23951820faefc72f540e60e9da67296a868b3",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "06d18b123e2a83e90d2f311136785ab2411e1d54",
+        "label": "Core",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "telcoin-peg-stability-vault-trail-of-bits-2026-05-28",
+    "protocol": "Telcoin",
+    "title": "Peg stability vault",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Vault",
+      "Peg stability",
+      "Rust"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2026-05-28",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2026-06-telcoin-solanapegstabilityvault-securityreview.pdf",
+        "blob": "2e769fd9fd20dcdd83cdfefe5e91605c05179588",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "3443e9bf6c7ee0da9a90ad78d0e4a222125155c3",
+        "label": "Solana PSV",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "uniswap-margin-trading-changes-openzeppelin-2026-12-09",
+    "protocol": "Uniswap",
+    "title": "Margin trading changes",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Periphery",
+      "Margin trading",
+      "PositionAmountResolver.sol",
+      "IAmountResolver.sol",
+      "ILendingAdapter.sol",
+      "IMarginAccount.sol",
+      "IMarginRouter.sol",
+      "MarginActions.sol",
+      "MarginCalldataDecoder.sol",
+      "TransientPlanState.sol",
+      "Units.sol"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2026-12-09",
+    "dateKind": "report",
+    "kind": "Diff review",
+    "links": [
+      {
+        "source": "periphery",
+        "path": "audits/OpenZeppelin_audit_margin_trading_diff.pdf",
+        "blob": "d96e4e941eac67e60383a5a37fea6e9667be2b30",
+        "revision": "1e1d8e9a8cc18ff82c88754e02f7740e83f11b73",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "note": "Only modified or added files were in scope. The base is the snapshot from the prior margin trading audit.",
+    "refs": [
+      {
+        "sha": "e9b50f5",
+        "label": "Base",
+        "page": 4
+      },
+      {
+        "sha": "1c86348",
+        "label": "Target",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "uniswap-margin-trading-openzeppelin-2026-08-24",
+    "protocol": "Uniswap",
+    "title": "Margin trading",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Periphery",
+      "Margin trading",
+      "AaveLendingAdapter.sol",
+      "AaveV4LendingAdapter.sol",
+      "MorphoLendingAdapter.sol",
+      "V4Router.sol",
+      "ILendingAdapter.sol",
+      "IMarginAccount.sol",
+      "IMarginRouter.sol",
+      "CompoundV3LendingAdapter.sol",
+      "MarginAccount.sol",
+      "MarginAccountFactory.sol",
+      "MarginRouter.sol"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2026-08-24",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "periphery",
+        "path": "audits/OpenZeppelin_audit_margin_trading.pdf",
+        "blob": "5b84e00528afc4d69b63b8b604165ded3224f354",
+        "revision": "1e1d8e9a8cc18ff82c88754e02f7740e83f11b73",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "refs": [
+      {
+        "sha": "e9b50f5",
+        "label": "v4 Periphery",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "uniswap-periphery-and-universal-router-openzeppelin-2024-09-05",
+    "protocol": "Uniswap",
+    "title": "Periphery and Universal Router",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Periphery",
+      "PositionManager.sol",
+      "V4Router.sol",
+      "Universal Router",
+      "Solidity"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2024-09-05",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "periphery",
+        "path": "audits/OpenZeppelin_audit_periphery_universal_router.pdf",
+        "blob": "794db691c2c0d10b6c992907b586afd7693f0ac3",
+        "revision": "1e1d8e9a8cc18ff82c88754e02f7740e83f11b73",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "article": "uni-router",
+    "published": "2024-08-30",
+    "version": "v4",
+    "note": "The public article predates this PDF. Router coverage focused on v4 integration.",
+    "start": "2024-08-05",
+    "end": "2024-08-23",
+    "refs": [
+      {
+        "label": "v4 Periphery",
+        "sha": "df47aa9ba521fc15ffd339dc773d32f5fc4c91fc",
+        "publication": true
+      },
+      {
+        "label": "Universal Router",
+        "sha": "4ce107d6387558b97816293fe2c0d4d7c4cadef4",
+        "publication": true
+      }
+    ]
+  },
+  {
+    "id": "uniswap-permissioned-pools-cantina-2026-08-20",
+    "protocol": "Uniswap",
+    "title": "Permissioned pools",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Permissioned pools",
+      "Universal Router",
+      "Periphery",
+      "v4-hooks-public"
+    ],
+    "firm": "Cantina",
+    "date": "2026-08-20",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "periphery",
+        "path": "audits/permissionedPools/Cantina_report_permissioned_pools.pdf",
+        "blob": "263f30287eb1048273c2b12cc26048769c3f83c8",
+        "revision": "1e1d8e9a8cc18ff82c88754e02f7740e83f11b73",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "refs": [
+      {
+        "sha": "0b997cc0",
+        "label": "Universal Router",
+        "page": 4
+      },
+      {
+        "sha": "e40c0a3f",
+        "label": "v4 Periphery",
+        "page": 4
+      },
+      {
+        "sha": "bb21676f",
+        "label": "Hooks",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "uniswap-permissioned-pools-openzeppelin-2026-05-11",
+    "protocol": "Uniswap",
+    "title": "Permissioned pools",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Permissioned pools",
+      "Periphery",
+      "PositionManager.sol"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2026-05-11",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "periphery",
+        "path": "audits/permissionedPools/OpenZeppelin_permissioned_pools_report.pdf",
+        "blob": "66c8cf516fe1e5957d9d6bc875b8e8666c775f53",
+        "revision": "1e1d8e9a8cc18ff82c88754e02f7740e83f11b73",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "refs": [
+      {
+        "sha": "12bd7ce",
+        "label": "v4 Periphery",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "uniswap-v3-core-trail-of-bits-2021-03-12",
+    "protocol": "Uniswap",
+    "title": "v3 Core",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "Solidity",
+      "v3-core"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2021-03-12",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "v3",
+        "path": "audits/tob/audit.pdf",
+        "blob": "7a7f0dc49436abdd9f8966ba2e274aa9dade6335",
+        "revision": "5ea68a77cb541c6b3812df783be71ba8c081e25f",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v3",
+    "refs": [
+      {
+        "sha": "99223f3",
+        "label": "v3 Core",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "uniswap-v4-core-openzeppelin-2024-07-17",
+    "protocol": "Uniswap",
+    "title": "v4 Core",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "PoolManager.sol",
+      "Hooks",
+      "ERC6909.sol",
+      "ProtocolFees.sol",
+      "Solidity"
+    ],
+    "firm": "OpenZeppelin",
+    "date": "2024-07-17",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "uniswap",
+        "path": "docs/security/audits/OpenZeppelin_audit_core.pdf",
+        "blob": "c2ebce668630dadc9423674a2c3a33a9aaf578cb",
+        "revision": "bea7f6d1c11cd5dc4f0d5151ffa37a1c239feee6",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "article": "uni-core",
+    "published": "2024-08-27",
+    "version": "v4",
+    "note": "New files were audited in full. Selected libraries received a diff review against v3. Publication refers to the auditor’s article.",
+    "start": "2024-05-27",
+    "end": "2024-06-21",
+    "refs": [
+      {
+        "label": "v4 Core",
+        "sha": "d5d4957b35750e8cf1f3db5584e77eef4861c21e",
+        "publication": true
+      },
+      {
+        "label": "v3 library baseline",
+        "sha": "d8b1c635c275d2a9450bd6a78f3fa2484fef73eb",
+        "publication": true
+      }
+    ]
+  },
+  {
+    "id": "uniswap-v4-core-trail-of-bits-2024-09-05",
+    "protocol": "Uniswap",
+    "title": "v4 Core",
+    "networks": [
+      "EVM"
+    ],
+    "scope": [
+      "Core",
+      "Solidity",
+      "v4-core"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2024-09-05",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "uniswap",
+        "path": "docs/security/audits/TrailOfBits_audit_core.pdf",
+        "blob": "6f23eda3b88524e7ed58372d4edf04f6cbdef981",
+        "revision": "bea7f6d1c11cd5dc4f0d5151ffa37a1c239feee6",
+        "verified": "2026-12-25"
+      },
+      {
+        "source": "tob",
+        "path": "reviews/2024-07-uniswap-v4-core-securityreview.pdf",
+        "blob": "6f23eda3b88524e7ed58372d4edf04f6cbdef981",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and scope section",
+    "version": "v4",
+    "refs": [
+      {
+        "sha": "7a72031574fc4548ca8fce197114cf87d5a2c037",
+        "label": "v4 Core",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "wormhole-aptos-modules-zellic-2022-11-29",
+    "protocol": "Wormhole",
+    "title": "Aptos modules",
+    "networks": [
+      "Aptos"
+    ],
+    "scope": [
+      "Deployer",
+      "Serialization",
+      "Move"
+    ],
+    "firm": "Zellic",
+    "date": "2022-11-29",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Wormhole Aptos - Zellic Audit Report.pdf",
+        "blob": "1c29b26c4581cd8516a66d19f48e937e12ba89ad",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "a3c9de7d2d3aedff7ecd95a9bce465fd6124ad1c",
+        "label": "Wormhole",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "wormhole-governor-and-watchers-trail-of-bits-2023-04-07",
+    "protocol": "Wormhole",
+    "title": "Governor and watchers",
+    "networks": [],
+    "scope": [
+      "Governor",
+      "Watchers",
+      "Go"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2023-04-07",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2023-03-wormhole-securityreview.pdf",
+        "blob": "52921cbb0d6dcb364b61fcb83a0dba635f4879d1",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "3b8de17d02ca60e2cac3f4d86d3112c5f572ba96",
+        "label": "Wormhole",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "wormhole-multigov-staking-zellic-2025-02-04",
+    "protocol": "Wormhole",
+    "title": "MultiGov staking",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "MultiGov",
+      "Staking",
+      "Rust"
+    ],
+    "firm": "Zellic",
+    "date": "2025-02-04",
+    "dateKind": "report",
+    "kind": "Audit",
+    "links": [
+      {
+        "source": "zellic",
+        "path": "Wormhole MultiGov - Zellic Audit Report.pdf",
+        "blob": "4b335044331e74627df5fd027303f880e1cb8a20",
+        "revision": "af7798594d192a439f9e7fd294aa3ed9730b2168",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and engagement targets",
+    "refs": [
+      {
+        "sha": "d899f66a7d2c11c2c077ff3fdcde130d46e2dfd7",
+        "label": "MultiGov",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "zetachain-solana-gateway-trail-of-bits-2025-01-28",
+    "protocol": "ZetaChain",
+    "title": "Solana gateway",
+    "networks": [
+      "Solana"
+    ],
+    "scope": [
+      "Gateway",
+      "Rust",
+      "Anchor"
+    ],
+    "firm": "Trail of Bits",
+    "date": "2025-01-28",
+    "dateKind": "report",
+    "kind": "Summary",
+    "links": [
+      {
+        "source": "tob",
+        "path": "reviews/2025-01-zetachain-solana-gateway-security-review.pdf",
+        "blob": "c4602b8a00472cd5d7c3c921bcef637df0890781",
+        "revision": "cede53eb08f8d71f05db125d952b2633d8187d0e",
+        "verified": "2026-12-25"
+      }
+    ],
+    "evidence": "PDF cover and project targets or engagement summary",
+    "refs": [
+      {
+        "sha": "2c186833030720cde8f01761dda6245b93504a5f",
+        "label": "Solana protocol",
+        "page": 4
+      }
+    ]
+  }
+]
